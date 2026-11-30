@@ -16,7 +16,7 @@ Vault para construir una base de conocimiento académico personal. Conecta paper
 | `Noticias/` | Boletines semanales de IA en educación e ingeniería |
 | `Noticias-Biotec/` | Boletines semanales de investigación en biotecnología |
 | `rutinas/` | Prompts versionados de las dos Rutinas semanales |
-| `tools/` | Utilidades del vault (backlinks derivados, extracción de figuras) |
+| `tools/` | Utilidades del vault (backlinks derivados). **Ojo: `tools/extraer-figuras.py`, que este archivo documenta más abajo, NO existe en el repo, medido el 2026-11-30. `docs/figuras/` tiene solo su README y ningún boletín ha usado un bloque `figura`. O se escribe la herramienta o se saca de la documentación.** |
 
 ## Visualizador web (GitHub Pages)
 
@@ -102,7 +102,12 @@ más firme del entorno.
 
 **ESTADO DEL CONECTOR DE SCHOLAR GATEWAY, medido el 2026-11-16: alcanza la semana
 corriente y su presupuesto real es de DOS consultas. No reinicia hasta el 1 de
-diciembre de 2026.** Su techo medido ese día fue el 14 de noviembre, dos días atrás,
+diciembre de 2026.** **Reconfirmado el 2026-11-30:** una consulta devolvió
+`free_tier_limit_reached` con `query_as_executed: null`, y el mensaje del payload vuelve a
+fijar el reinicio el **1 de diciembre de 2026**. Importa que una consulta rechazada así **no
+gasta presupuesto**, porque la búsqueda no se ejecuta, de modo que sondear el estado es
+gratis. La edición del 30 de noviembre salió sin conector; la del 7 de diciembre lo tiene con
+dos consultas. Su techo medido ese día fue el 14 de noviembre, dos días atrás,
 de modo que dejó de ser retrospectivo. Pero la tercera consulta devolvió
 `free_tier_limit_reached` con `query_as_executed: null` y `result_count: 0`, y el
 mensaje del payload fija el reinicio el 1 de diciembre. Las ediciones del 23 y del 30
@@ -356,12 +361,36 @@ un piso garantizado para la semana siguiente, así que vuelva a medir cada sesi�
 fue la única que alcanzó la ventana y produjo los dos únicos candidatos con fecha plenamente
 publicable del barrido.
 
+**Medidos otra vez el 2026-11-30, y el techo tampoco es monótono HACIA ABAJO:** `s41239` al
+24 de noviembre (artículo 66), `s10639` al 28, `s40594` al 25 (artículo 69), y `s40561`
+**recuperó 65 días** hasta el 18 de noviembre desde el 14 de septiembre de la semana
+anterior. El retroceso de la semana pasada era una instantánea vieja del índice, no un paro
+editorial. Conclusión que ya se puede dar por establecida: **el techo de Springer se mueve en
+las dos direcciones y una medición no es un piso ni un techo para la semana siguiente.**
+Mídalo cada sesión, revista por revista. Dos advertencias de uso añadidas ese día: consulte
+la **portada** de la revista y no el listado paginado `/articles`, que sirvió instantáneas de
+hasta dos meses de diferencia en la misma sesión; y en `s40594` dos consultas independientes
+coincidieron en fecha y número de artículo pero devolvieron **títulos incompatibles**, así
+que la regla es **publicar fecha y número con dos consultas concordantes, y exigir una
+tercera para el título**. Añada `s44217` (*Discover Education*) a la lista de techos: aparece
+en los resultados y nunca se ha medido.
+
 **Y la vía del DOI de Frontiers se cayó, medido el 2026-11-23.** La forma documentada en la
 tabla de legibilidad (`"DOI 10.3389/..."` entre comillas) devolvió cero en los dos DOI
 recientes que se probaron, igual que las consultas por título exacto. Peor: el resumidor no
 declaró el vacío, ofreció artículos con DOI numéricamente cercanos y fechas de octubre.
 **Frontiers queda como MDPI, legible hacia atrás y ciego en la quincena corriente.** Era la
 última vía de fechado publicable para ese sello.
+
+**RETRACTACIÓN del 2026-11-30: la vía del DOI de Frontiers NO está caída.** La forma
+`"DOI 10.3389/feduc.2026.1874639"` entre comillas devolvió la cadena completa de primera
+mano, recibido 7 de mayo, revisado 8 de junio, aceptado 18 de junio y publicado 14 de julio
+de 2026, con tipo y volumen. Lo que falla no es la ruta, es el alcance: el techo medido ese
+día fue el **13 de noviembre de 2026** (`10.3389/feduc.2026.1994161`). La redacción correcta
+es que Frontiers es **legible hacia atrás por DOI con fecha publicable, y ciego en la semana
+corriente**. El cero del 2026-11-23 se midió sobre DOI que estaban por encima del techo, y
+se interpretó como caída de la vía. Distinga siempre «la ruta no funciona» de «el artículo
+está por encima del techo», porque la segunda se arregla esperando y la primera no.
 
 **Trampa del digesto `edtechdev/aied`, medida el 2026-11-23.** Su rezago bajó a tres días,
 mejor que las cuatro revistas de Springer, y eso confirma su ascenso. Pero el campo `created`
@@ -386,6 +415,37 @@ el lunes 16 y el sábado 21 quedan 6.435 identificadores sin archivar. **Un iden
 cae en un hueco se puede fechar por intervalo**, que es defendible y hay que declarar como
 intervalo: si no aparece en la banda del día siguiente archivado, se anunció dentro del
 hueco. Cuando el archivo falle así, el sustituto es `edtechdev/aied`.
+
+**CUARTO MODO DE FALLA, medido el 2026-11-30: el feed rancio reservido con la fecha del día
+siguiente, y la falla es MIXTA entre categorías del mismo día.** El viernes 27 de noviembre,
+`cs.CY`, `cs.HC`, `cs.DL`, `cs.SE` y `cs.LG` trajeron el archivo vacío de 892 bytes ya
+conocido. Pero `cs.CL` y `cs.AI` trajeron un archivo **con contenido**, que es el feed del
+jueves 26 reservido con el `pubDate` del viernes: la lista de `guid` es idéntica elemento por
+elemento, ninguno de los 151 identificadores `new` del viernes falta en el jueves, el tamaño
+en bytes coincide y el md5 difiere solo en `pubDate` y `lastBuildDate`. **Quien confíe en el
+`pubDate` fecha mal 151 trabajos**, y engaña en dirección contraria a las otras tres fallas,
+porque el archivo parece sano. **La defensa es deduplicar por identificador contra el día
+anterior**, no basta con leer el `pubDate`. Corolario: las cuatro fallas conocidas son día
+ausente, archivo vacío de 892 bytes, día absorbido por el siguiente, y feed rancio con fecha
+corregida; y pueden coexistir en el mismo día según la categoría.
+
+Bandas del 23 al 30 de noviembre de 2026, solo `announce_type=new`, sobre siete categorías:
+lun 23 `2611.26663`-`2611.27978` (271, **coincide exacto** con la medición de la semana
+anterior, lo cual valida la tubería); mar 24 `2611.27991`-`2611.31228` (625); mié 25
+`2611.31245`-`2611.33148` (358); jue 26 `2611.33160`-`2611.34945` (326); vie 27 sin anuncio
+genuino; lun 30 `2611.34954`-`2611.37957` (569). El jueves 26 fue Acción de Gracias y el
+lunes 30 trae aproximadamente el doble de un lunes normal, compatible con absorción del
+viernes sin forma de confirmarlo. Bandas contiguas, ningún identificador huérfano, nada que
+fechar por intervalo.
+
+**Dos reglas sobre las listas de exclusión, medidas el 2026-11-30.** El patrón suelto
+`\d{4}\.\d{4,5}` devuelve 215 cadenas en `Noticias/` de las que **82 son falsos
+positivos**, porque los DOI de Frontiers y de otros sellos llevan año y número de artículo
+con la misma forma: exija el prefijo `arXiv:` o `arxiv.org/abs`. Y **no excluya por apellido
+suelto**: Lin, Wang, Liu, Huang, Lee, Chen, Li, Shakiba y Luchini designan obras distintas en
+más de una edición, de modo que excluir por apellido descarta trabajos legítimos. La
+exclusión correcta es por identificador, y un apellido repetido solo justifica mirar con
+cuidado.
 
 `search_repositories` y `search_code` consultan todo GitHub aunque
 `get_file_contents` esté restringido al repo de la sesión, y sirven para dos
