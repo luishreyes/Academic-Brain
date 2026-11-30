@@ -110,3 +110,4 @@ Principios éticos y normas institucionales que regulan el comportamiento honest
 - [[notes/papers/2026-06-28_redefinir-evaluacion-integridad-academica-ia]]
 - [[notes/papers/2026-06-28_stem-faculty-evaluacion-genai]]
 - [[notes/papers/2026-06-28_stem-faculty-perspectives-genai]]
+- [[notes/papers/2026-11-30_peh-piso-de-la-ia-informacion-del-item]]

@@ -28,3 +28,4 @@ Teoría y métodos de construcción, validación y análisis de instrumentos de 
 - [[notes/papers/2026-06-28_revision-srl-seis-modelos]]
 - [[notes/papers/2026-06-28_taics-escala-competencia-ia-docente]]
 - [[notes/papers/2026-06-30_pacientes-virtuales-ia-comunicacion-odontologica]]
+- [[notes/papers/2026-11-30_peh-piso-de-la-ia-informacion-del-item]]

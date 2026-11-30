@@ -28,3 +28,4 @@ Diseño experimental en que los participantes son asignados aleatoriamente a con
 - [[notes/papers/2026-07-01_evidencia-medica-inteligencia-artificial]]
 - [[notes/papers/2026-07-09_impacto-aprendizaje-genai-rct]]
 - [[notes/papers/2026-07-10_ia-escritura-colaborativa-cohesion-l2]]
+- [[notes/papers/2026-11-30_srijiwangsa-chatbot-farmacologia-uso-voluntario]]

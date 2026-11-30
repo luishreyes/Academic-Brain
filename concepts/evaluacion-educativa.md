@@ -170,3 +170,5 @@ Queda sin responder la pregunta que daría sentido a las otras ciento treinta. N
 - [[notes/papers/2026-07-09_impacto-aprendizaje-genai-rct]]
 - [[notes/papers/2026-07-21_ia-formacion-cirugia-cardiovascular-examenes]]
 - [[notes/papers/2026-08-17_llm-problemas-termodinamica-textbook]]
+- [[notes/papers/2026-11-27_kurc-contraverificacion-calibracion-recurso-abierto]]
+- [[notes/papers/2026-11-30_peh-piso-de-la-ia-informacion-del-item]]

@@ -28,3 +28,5 @@ La síntesis que el conjunto sostiene, entonces, es más incómoda que la que su
 - [[notes/papers/2026-01-01_conciencia-etica-genai-estudiantes-ingenieria]]
 - [[notes/papers/2026-01-29_authentic-assessment-genai]]
 - [[notes/papers/2026-06-28_tool-tutor-crutch-scaffolding-offloading]]
+- [[notes/papers/2026-11-27_kurc-contraverificacion-calibracion-recurso-abierto]]
+- [[notes/papers/2026-11-30_peh-piso-de-la-ia-informacion-del-item]]

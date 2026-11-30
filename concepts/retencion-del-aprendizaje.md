@@ -29,3 +29,5 @@ Y Nakamura añade la pieza que vuelve incómoda la lectura optimista de esta pá
 - [[notes/papers/2026-06-28_socratic-mind-genai-assessment]]
 - [[notes/papers/2026-07-09_impacto-aprendizaje-genai-rct]]
 - [[notes/papers/2026-10-01_nakamura-aumento-o-erosion-descarga-cognitiva]]
+- [[notes/papers/2026-11-30_peh-piso-de-la-ia-informacion-del-item]]
+- [[notes/papers/2026-11-30_srijiwangsa-chatbot-farmacologia-uso-voluntario]]

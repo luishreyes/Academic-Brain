@@ -37,3 +37,4 @@ Dependencia excesiva o acrítica de los sistemas de IA, en la que el usuario ace
 - [[notes/papers/2026-07-10_ia-escritura-colaborativa-cohesion-l2]]
 - [[notes/papers/2026-07-21_ia-formacion-cirugia-cardiovascular-examenes]]
 - [[notes/papers/2026-10-01_nakamura-aumento-o-erosion-descarga-cognitiva]]
+- [[notes/papers/2026-11-27_kurc-contraverificacion-calibracion-recurso-abierto]]

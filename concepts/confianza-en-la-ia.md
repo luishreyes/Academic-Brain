@@ -31,3 +31,4 @@ El estudio de Cheung, Maier y Lieder aporta la pieza que explica por qué esa co
 - [[notes/papers/2026-07-01_evidencia-medica-inteligencia-artificial]]
 - [[notes/papers/2026-07-02_llm-sesgos-cognitivos-decisiones-morales]]
 - [[notes/papers/2026-07-07_never-skilling-ia-educacion-medica]]
+- [[notes/papers/2026-11-27_kurc-contraverificacion-calibracion-recurso-abierto]]

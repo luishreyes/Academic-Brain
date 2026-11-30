@@ -2,7 +2,7 @@
 window.__ACADEMIC_BRAIN__ = {
   "generated": null,
   "counts": {
-    "papers": 392,
+    "papers": 395,
     "articles": 53,
     "books": 75,
     "fiction": 65,
@@ -107,7 +107,7 @@ window.__ACADEMIC_BRAIN__ = {
       "definition": "Conjunto de competencias necesarias para comprender, evaluar críticamente y usar sistemas de IA de manera efectiva en contextos personales, académicos y profesionales; incluye dimensiones técnicas, éticas, sociales, legales y de aplicación.",
       "literature": "",
       "path": "concepts/alfabetizacion-en-ia.md",
-      "degree": 103
+      "degree": 104
     },
     {
       "id": "concepts/alineamiento-de-ia",
@@ -653,7 +653,7 @@ window.__ACADEMIC_BRAIN__ = {
       "definition": "Actitud de creer que un agente de IA ayudará a alcanzar los objetivos del usuario en situaciones de incertidumbre; predice la adopción y el uso rutinario de la IA y, vía sesgo de automatización, puede derivar en la aceptación acrítica de sus salidas.",
       "literature": "Cinco trabajos —tres estudios empíricos, una revisión que cita un informe de confianza pública, y un artículo de divulgación institucional— convergen en un diagnóstico compartido: la confianza en la IA rara vez está calibrada con la fiabilidad real del sistema, y esa brecha es el mecanismo que explica tanto la sobredependencia cognitiva como los riesgos éticos documentados en el corpus. El hallazgo más contundente proviene de Choudhuri et al., cuyo modelo PLS-SEM sobre 299 estudiantes STEM de cinco universidades muestra que la confianza predice fuertemente el uso rutinario de la genAI (β = 0.64) y que este, a su vez, media casi por completo (VAF > 0.8) la caída en reflexión (β = −0.66), pensamiento crítico (β = −0.41) y necesidad de comprensión (β = −0.21). El dato más inquietante de ese estudio es que los rasgos que STEM valora como indicadores de preparación profesional —tolerancia al riesgo, autoeficacia computacional, motivación tecnofílica— predicen mayor uso y, por tanto, mayor desenganche cognitivo: la confianza no protege a los mejor preparados, los expone más.\n\nLiu, Fan y Pan documentan el mismo fenómeno desde una óptica cualitativa y en un dominio distinto (programación en Java, un semestre, teoría fundamentada). Su corpus de interacción revela una \"Ilusión de Diálogo\": los estudiantes narran su relación con Copilot como colaboración de un tutor 24/7, mientras los logs muestran que el 75% de los prompts fueron delegación transaccional de un solo paso. Dos patrones de confianza mal calibrada emergen según la experiencia: los novatos exhiben \"Trust-but-Can't-Verify\" (confían porque no tienen la base para verificar), y los estudiantes avanzados sufren el \"Boilerplate Blindspot\" (delegan acríticamente el código que juzgan trivial, y ahí es donde aparecen los defectos). Ambos casos son formas distintas de la misma \"calibración metacognitiva atenuada\": la confianza en la propia competencia se desacopla de la capacidad real sin asistencia.\n\nJamal Eddine et al. sitúan este mismo problema en un nivel estructural: dentro de su mapeo de evidencia sobre brecha digital y GenAI, señalan que la \"sobreconfianza\" estudiantil surge cuando la confianza en la adopción supera la preparación institucional y la capacitación docente, una \"paradoja de adopción\" que citan del Trust in AI Report 2025 (Melbourne/KPMG) y que resulta más aguda en economías emergentes. Es una lectura complementaria, no contradictoria, a la de Choudhuri y Liu et al.: donde estos últimos ven la descalibración como un fenómeno psicológico individual, Jamal Eddine la ve como un desfase institucional —la infraestructura de gobernanza no alcanza al ritmo de adopción—, y Georgieva y Stuart, desde EDUCAUSE, proponen la respuesta normativa a ese mismo desfase: la confianza no debe darse por sentada ni construirse solo por default de mercado, sino cultivarse deliberadamente mediante gobernanza (su propuesto Comité Institucional de Revisión Ética, AIERB) y principios explícitos de transparencia y rendición de cuentas, precisamente porque perciben que \"acelerar la creatividad\" sin marcos éticos \"arriesga... erosionar relaciones educativas\" y desplazar a los docentes de mentores a monitores.\n\nEl estudio de Cheung, Maier y Lieder aporta la pieza que explica por qué esa confianza acrítica es, en efecto, arriesgada: al comparar las decisiones morales de GPT-4, Llama 3.1-Instruct y Claude 3.5 Sonnet con las de participantes humanos, encuentran que los LLMs exhiben un sesgo de omisión muchísimo más marcado que las personas (~45 puntos porcentuales de diferencia entre elegir la opción de costo-beneficio según coincida con acción u omisión, frente a apenas ~5 puntos en humanos) y un \"sesgo sí-no\" no observado en personas, que hace que el consejo del modelo cambie según cómo se formule la pregunta. Cruzan menos de 0.7 de correlación con las respuestas humanas en la mayoría de dilemas —evidencia de que los LLMs no solo están más sesgados, sino que razonan de forma cualitativamente distinta— y localizan el origen del sesgo en el fine-tuning conversacional (RLHF), no en el preentrenamiento. Su conclusión explícita conecta directamente con el resto del corpus: la confianza acrítica en el consejo moral de un LLM puede amplificar sesgos humanos existentes e introducir sesgos enteramente nuevos. Leído junto a Choudhuri et al. y Liu et al., el conjunto sugiere que la confianza en la IA opera como un mecanismo único con manifestaciones en tres niveles —cognitivo (erosión de hábitos de pensamiento), procedimental (incapacidad de verificar lo delegado) y normativo (aceptación de juicios sesgados)— y que ninguno de los cinco estudios encuentra evidencia de que la experiencia previa, la pericia técnica o el nivel académico actúen como protección automática contra la descalibración.",
       "path": "concepts/confianza-en-la-ia.md",
-      "degree": 12
+      "degree": 13
     },
     {
       "id": "concepts/conservacion-de-la-naturaleza",
@@ -1134,7 +1134,7 @@ window.__ACADEMIC_BRAIN__ = {
       "definition": "Campo de investigación y práctica sobre la enseñanza y el aprendizaje en las profesiones de la salud (medicina, odontología/estomatología, enfermería); incluye formación de competencias clínicas, evaluación del desempeño y la integración de tecnologías educativas.",
       "literature": "",
       "path": "concepts/educacion-medica.md",
-      "degree": 8
+      "degree": 10
     },
     {
       "id": "concepts/educacion-superior",
@@ -1148,7 +1148,7 @@ window.__ACADEMIC_BRAIN__ = {
       "definition": "Sistema universitario, sus políticas, modelos pedagógicos y estructura institucional; incluye debates sobre misión de la universidad, financiamiento y reforma educativa.",
       "literature": "",
       "path": "concepts/educacion-superior.md",
-      "degree": 162
+      "degree": 165
     },
     {
       "id": "concepts/electrofisiologia",
@@ -1234,7 +1234,7 @@ window.__ACADEMIC_BRAIN__ = {
       "definition": "Diseño experimental en que los participantes son asignados aleatoriamente a condiciones de tratamiento o control; estándar de oro para establecer causalidad en intervenciones.",
       "literature": "",
       "path": "concepts/ensayo-controlado-aleatorio.md",
-      "degree": 19
+      "degree": 20
     },
     {
       "id": "concepts/ensenanza-basada-en-evidencia",
@@ -1419,7 +1419,7 @@ window.__ACADEMIC_BRAIN__ = {
       "definition": "Diseño, validez y mecanismos de evaluación del aprendizaje en educación superior; incluye debates sobre autenticidad, integridad y reformas estructurales para mantener la validez ante el uso de IA generativa.",
       "literature": "La página reúne 135 notas: 114 papers, 20 artículos y un libro. La más antigua es Biggs (1996) y casi todo lo demás es posterior a noviembre de 2022, lo que le da a la keyword una forma peculiar, con una base teórica delgada y un aluvión reciente encima. Conviene decir primero de qué está hecha esa masa. Veinticinco notas llevan la marca de revisión de literatura, y los textos que fijaron el vocabulario con que hoy se discute el asunto declaran, uno tras otro, que no tienen datos propios. El documento de consenso que Lodge, Howard, Bearman y Dawson (2023) prepararon para TEQSA salió de un foro de dos días. La AI Assessment Scale de Perkins, Furze, Roe y MacVaugh (2024) se publica con una cohorte piloto y sin evidencia de eficacia. Pyakurel y Souppez (2024), Kadel y colegas (2024), Corbin, Dawson y Liu (2025), Kickbusch y colegas (2025), Perkins (2026) y Ahangama (2026) son conceptuales por declaración propia. Quien venga a esta página buscando qué funciona encontrará sobre todo qué se ha propuesto, y la distancia entre ambas cosas es el verdadero hallazgo del conjunto.\n\nLa primera tensión enfrenta el rediseño que convive con la máquina contra el blindaje que la excluye, y las dos posturas llegan con evidencia de naturaleza distinta. Bridgeman, Weeks y Liu (2024) defienden los dos carriles de la Universidad de Sídney con datos operativos y contundentes: en 2024 esa universidad corrió unas 30.000 evaluaciones con más de 2,2 millones de entregas, estimó que apenas el 15% podía considerarse segura y concluyó que la validez del 75% restante estaba comprometida. Curtis (2025) responde que la dicotomía es insostenible y reclama un carril intermedio, y su argumento se apoya en analogías, no en mediciones: si la indetectabilidad bastara para abolir límites, habría que legalizar el contract cheating, que tampoco se detecta. La formulación más filosa del debate es la de Corbin, Dawson y Liu (2025), que separan los cambios discursivos de los estructurales y llaman ilusión de aplicación a los semáforos y escalas que comunican reglas sin poder hacerlas cumplir. Es la distinción más citada de esta keyword y es, también, un análisis conceptual que no mide el efecto real de ninguno de los dos tipos de cambio sobre la conducta estudiantil.\n\nLa evaluación auténtica es la recomendación que más se repite y la que peor sale parada cuando alguien la somete a prueba. Kofinas, Tsay y Pike (2025) montaron una serie de experimentos de calificación en dos universidades británicas y encontraron dos cosas: los evaluadores no distinguen de forma fiable los trabajos con aporte de IA, y el nivel de autenticidad de la tarea no tuvo efecto sobre esa capacidad de detección ni sobre la protección frente al uso indebido. El dato desarma la premisa de buena parte del corpus. Su, O'Dea, Wood y Seidl (2026) sostienen lo contrario en una revisión rápida de doce artículos tomados de dos revistas, y añaden que solo alrededor del 5% de los estudiantes usaría la IA para hacer trampa, cifra que conviene leer junto a la de Chirikov, Smirnov y Kizilcec (2026) en Science: con 95.513 estudiantes de veinte universidades públicas estadounidenses y un experimento de aleatorización de listas diseñado precisamente para sortear la deseabilidad social, el 9% de los usuarios admitió haber entregado contenido generado por IA sabiendo que podía no estar permitido, y la cifra sube al 26% entre los usuarios diarios. No son la misma pregunta, pero el salto entre un 5% autodeclarado y un 26% estimado indirectamente dice algo sobre el valor probatorio de las encuestas directas que abundan en estas notas.\n\nEl eje que este archivo persigue, quién emite el veredicto de calidad y en qué momento, atraviesa el corpus en tres capas que rara vez se leen juntas. En la primera la máquina es examinada, y el techo se movió muy rápido: Nikolic y colegas (2023) reportaron que ChatGPT aprobaba tres de diez asignaturas de ingeniería; Frenkel y Emara (2024) midieron 36 aciertos sobre 47 preguntas del FE mecánico con GPT-4 frente a 24 con la versión gratuita; Loubet y colegas (2025) administraron el mismo examen de termodinámica a 90 estudiantes y al modelo o3, con 58% de reprobación humana, un solo estudiante con A y el modelo por encima de él; Gobira y colegas (2026) obtuvieron 86,8% en 189 ítems de glaucoma contra 62,9% agregado de seis residentes, y Bayıcı y colegas (2026) 81,3 puntos contra 58,1 en seis exámenes nacionales de cirugía cardiovascular. Esa curva ascendente tiene un contrapeso que casi nadie cita: el desempeño se desploma donde empieza el juicio. Shahid y Walmsley (2026) encontraron un declive monótono por nivel de Bloom con R² de 0,96, con 95,1% de acierto en recordar y 40,7% en crear, y describen una coherencia hueca que imita el lenguaje metacognitivo sin cadena de razonamiento debajo. Bayıcı midió 100% de acierto en preguntas basadas en guías y 71,0% en razonamiento inferencial, y apenas 33,3% en imágenes intraoperatorias.\n\nLa segunda capa es la máquina como emisora del veredicto, y ahí la evidencia es escasa y contradictoria. Xiao y colegas (2025) encontraron discrepancias de entre el 27% y el 46% al comparar calificadores LLM contra un humano en exámenes de bioprocesos. Ilieva y colegas (2025) obtuvieron notas finales idénticas en 12 de 15 estudiantes al calificar en paralelo con ChatGPT 4.5 y un equipo docente, con discrepancias de un solo nivel en los tres casos restantes, y señalan que la máquina no puede desviarse de los criterios prescritos mientras el docente sí premia el pensamiento no convencional. Pecuchová, Benko y Drlík (2026) aportan un matiz incómodo desde su dataset de modelos UML: la condición con retroalimentación de IA produjo más notas B que la condición docente, cerca del 21% frente al 15%, y también más Fx, cerca del 18% frente al 8%. La tercera capa, la del estudiante que emite el veredicto, es la que el archivo considera central y es la peor medida. Quince y Nikolic (2026) diseñaron una evaluación andamiada de dos partes para 64 estudiantes de ingeniería en enero y febrero de 2023, con un catálogo de 32 implicaciones éticas de la IA generativa: la cohorte identificó todas salvo tres, pero el promedio por estudiante fue bajo y los estudiantes reconocieron con más facilidad los beneficios que los riesgos. Es la única medición directa de juicio evaluativo en las 135 notas, viene de una sola cohorte y de un momento tecnológico que ya no existe.\n\nLa pregunta de validez tiene en Ding (2026) su medición más dura, y también la más incómoda para la literatura de rediseño. Con 117 estudiantes de ciencia de datos repartidos en tres ofertas de curso, documentó que las evaluaciones modulares con IA permitida daban medias de 92,55 en knowledge checks y 88,73 en tareas, mientras el examen presencial vigilado del mismo curso daba 62,82, con d de Cohen cercana a 1,51. El 90,2% alcanzó 90 o más en los knowledge checks y solo el 4,9% lo logró en el examen vigilado. El proyecto con problemas interconectados correlacionó 0,925 con ese examen frente a 0,671 de las tareas modulares, lo que convierte la varianza mayor del diseño interconectado en una virtud y no en un defecto. Hay que decir que la caída y el aumento de varianza no alcanzaron significancia estadística, que los tres cursos son del propio autor y que un solo curso tuvo examen vigilado. Aun así, la cifra del 90,2% contra el 4,9% es la demostración más limpia del corpus de que una nota alta en condiciones abiertas no es evidencia de dominio, que es exactamente lo que Biggs (1996) anticipó con su noción de backwash, cuando documentó que el 37% de sus 82 estudiantes alcanzaba el criterio de comprensión abstracta y un 40% adicional el relacional con una evaluación alineada por portafolio.\n\nSobre los instrumentos generados por máquina la evidencia es menor pero coincide en algo que suele pasarse por alto. Ould Ismail y colegas (2026) hicieron revisar 260 ítems de opción múltiple de patología clínica generados con GPT-4: el 41,5% se conservó sin tocar, el 33,1% con ediciones y el 25,4% se descartó, con la claridad como único predictor significativo de una disposición favorable (OR de 1,68; IC 95% 1,12 a 2,54; p = 0,013). El motivo de descarte más frecuente no fue el error factual sino la adecuación educativa, con 42,4%, casi siempre ítems demasiado fáciles, y los propios autores advierten que no midieron ningún desenlace de aprendizaje. Zhang y colegas (2026) añaden una advertencia transversal a toda la keyword: al validar en paralelo un instrumento de autorreporte y una prueba objetiva de alfabetización en IA sobre 288 docentes, las correlaciones entre ambos quedaron entre 0,07 y 0,24. Muchas de las notas que esta página reúne miden percepción y la discuten como si midiera competencia.\n\nLa integridad y la detección forman la línea que más se escribe y menos se mide en sus consecuencias. La convergencia técnica es sólida. Weber-Wulff y colegas (2023) sometieron 54 documentos de verdad conocida a 14 herramientas en 756 pruebas y ninguna superó el 80% de exactitud; la paráfrasis automática con Quillbot la bajó a cerca del 26% y GPT Zero llegó a una tasa de falsos positivos del 50%. Liang y colegas (2023) midieron 61,3% de falsos positivos promedio en ensayos TOEFL de no nativos, y un simple prompt de enriquecimiento léxico la redujo al 11,6%. Sun, Ma y Liao (2026) encontraron un AUC de 71,48% en tesis largas, 57,85% en tareas cortas y 54,71% en código, con un 40,09% de falsos positivos en tareas cortas entre las herramientas comerciales y hasta un 88% de contenido evasivo con edición híbrida. Hadra, Cambridge y Mesbah (2026) reportan que ambos detectores evaluados rinden peor en escritura científica que en humanidades, con chi cuadrado significativo, lo que pone a los estudiantes STEM en riesgo estructural. Garland (2026) cierra el argumento desde la teoría: con los parámetros que usa de ejemplo, exigir una potencia de 0,80 obliga a una tasa de falsos positivos de al menos 0,075, que en una institución de 10.000 estudiantes son unas 750 acusaciones falsas, y si la universidad exige menos del 1% de falsos positivos la potencia no puede pasar de 0,06. Ardito (2023) ya había calculado que con un 1% de falsos positivos y 70 entregas a lo largo de una carrera la probabilidad acumulada de una acusación errónea es del 50,5%. La disidencia existe y es metodológica: Deep y colegas (2025) encuentran resultados mixtos en su revisión narrativa, con herramientas concretas reportadas en torno al 95,59% de precisión, y detectores de dominio específico que aciertan casi perfecto dentro de su dominio y generalizan mal fuera de él.\n\nLo que casi nadie mide es el régimen que se propone en reemplazo. La divulgación obligatoria es la alternativa favorita del corpus y tiene los peores datos de cumplimiento que aquí se registran. Gonsalves (2025) halló que el 74% de los estudiantes no declaró su uso de IA pese a estar obligado, con el miedo a ser penalizado como barrera principal. García Ramos (2025) documentó que el 56% de los estudiantes reportó haber usado IA para el 76% o más de la tarea y que el 94% no especificó la versión del modelo. Ye y colegas (2026), con un diseño factorial de viñetas sobre 94 estudiantes de computación, encontraron que la equidad percibida de la calificación era el predictor negativo más fuerte de la exigencia de divulgación, con beta de −0,38, y que ninguna percepción interna predijo la intención personal de declarar. Azevedo y colegas (2025) añaden el dato institucional: el 94% de las cincuenta principales universidades estadounidenses tiene directrices, la aplicación está descentralizada en los programas de curso y hay muy poca orientación sobre cómo verificar una declaración. La política se apoya enteramente en el autorreporte justo donde la evidencia dice que el autorreporte falla.\n\nLa brecha entre desempeño asistido y competencia retirada la herramienta es la tensión mejor documentada y la que más choca con el resto de la literatura. Bastani y colegas (2025) obtuvieron mejoras del 48% y el 127% en la práctica asistida con dos tutores de GPT-4 y una caída del 17% en el examen sin asistencia para el brazo sin salvaguardas, con el brazo andamiado indistinguible del control; el artículo lleva una corrección posterior de PNAS que conviene consultar al citar cifras. Jošt, Taneski y Karakatič (2024) midieron en 32 estudiantes de programación una correlación negativa entre uso de LLM y la nota de una tarea con la herramienta prohibida, con rho de −0,347 global, −0,360 en depuración y −0,305 en generación de código, mientras pedir explicaciones adicionales no mostró efecto significativo. Contractor y Reyes (2026) son los únicos que midieron con la máquina apagada y a una semana: el acceso elevó el examen inmediato en 0,27 desviaciones estándar y la ganancia persistió, pero al separar a los estudiantes por cómo usaron la herramienta aparecieron dos poblaciones opuestas, y quienes la usaron para producir texto vieron evaporarse la ganancia de calidad apenas se la retiraron. De Silva y colegas (2026) nombran el fenómeno desde el otro lado del escritorio: sus 29 docentes STEM describen una ilusión de competencia estudiantil, con más entregas y estudiantes que se atascan al depurar el código que no escribieron. Ke y colegas (2026) lo formalizan como never-skilling y señalan lo que importa para esta página, que la proficiencia falsa es estructuralmente difícil de detectar porque el desempeño asistido parece adecuado.\n\nContra todo eso están los metaanálisis, y el desacuerdo no es sustantivo sino de momento de medición. Mo y colegas (2026) estiman un efecto global de 1,14 en g de Hedges sobre resultados de aprendizaje de pregrado, con heterogeneidad del 97,62% y una prueba de Egger que detecta sesgo de publicación con z de 9,06. Liu, Lu y Zuo (2025) obtienen 0,577 y encuentran que el conocimiento declarativo rinde 1,411 frente al procedimental 0,487, y el texto 0,624 frente al código 0,260. Huang y colegas (2025) reportan 0,751 en cualificación y observan ellos mismos que el uso no guiado puede inflar el resultado inmediato y deprimir el diferido. El metaanálisis de Wang y Fan (2025) está retractado y la nota del vault lo conserva precisamente por eso. Casi toda esa evidencia agregada mide durante la intervención. Casi toda la evidencia que mide después apunta en contra. No hay contradicción entre las dos literaturas porque no están midiendo el mismo momento, y esa observación, que es la más importante que el conjunto permite hacer, no la formula ninguna de las 135 notas.\n\nQueda sin responder la pregunta que daría sentido a las otras ciento treinta. Ninguna nota compara una evaluación rediseñada contra una convencional, sobre el mismo resultado de aprendizaje, con una posprueba diferida y sin asistencia. Ding se acerca más que nadie y compara formatos dentro de sus propios cursos sin alcanzar significancia. Contractor y Reyes miden la retirada de la herramienta, pero su manipulación es el acceso y no el diseño de la tarea. Tampoco hay nada sobre el costo: Perkins (2026), el FAQ de Sídney y Nicola-Richmond y colegas (2025), con sus doce académicos y diecisiete estudiantes, coinciden en que asegurar la evaluación es caro, intrusivo y cada vez más difícil, y ninguno lo cuantifica. Nadie mide si declarar el uso de IA cambia lo que el estudiante aprende; Gonsalves y García Ramos miden cumplimiento, Ye y colegas miden actitudes. Y el juicio evaluativo, que el corpus nombra una y otra vez como lo único que vale la pena evaluar cuando la producción es barata, aparece medido una sola vez, en 64 estudiantes, sin instrumento psicométrico y hace tres años. Esa es la casilla vacía, y es grande.",
       "path": "concepts/evaluacion-educativa.md",
-      "degree": 135
+      "degree": 137
     },
     {
       "id": "concepts/evolucion-cultural",
@@ -2133,7 +2133,7 @@ window.__ACADEMIC_BRAIN__ = {
       "definition": "Principios éticos y normas institucionales que regulan el comportamiento honesto en entornos educativos; incluye el plagio, la deshonestidad académica habilitada por IA, y los debates sobre detección y política.",
       "literature": "",
       "path": "concepts/integridad-academica.md",
-      "degree": 101
+      "degree": 102
     },
     {
       "id": "concepts/inteligencia-artificial",
@@ -2180,7 +2180,7 @@ window.__ACADEMIC_BRAIN__ = {
       "definition": "Capacidad del estudiante para decidir sobre la calidad de un trabajo, el propio y el ajeno, y para reconocer \"qué se ve como bueno\" sin que se lo diga una autoridad externa. En contextos de IA generativa designa la pregunta de diseño sobre quién emite el veredicto de calidad, el estudiante o la máquina: incluye la verificación de las salidas del modelo, la crítica de respuestas deficientes y el andamiaje explícito de esa capacidad en la evaluación.",
       "literature": "El término llega al vault por una puerta estrecha y lo recorre entero. Seis de las nueve notas que lo usan son trabajo sobre diseño de evaluación, no sobre aprendizaje con tutores, y en todas aparece como el residuo que la IA no puede tomar. Las otras tres llegaron después, en la reindexación de noviembre de 2026, y son de otra especie: en ellas el estudiante emite el veredicto sobre una salida concreta del modelo en lugar de discutirse como principio. Bridgeman, Weeks y Liu (2024) lo convierten en arquitectura: su enfoque de dos carriles reserva el carril asegurado para certificar resultados de aprendizaje y abre el carril no asegurado precisamente para desarrollar el juicio evaluativo, con uso de IA permitido y andamiado. La asimetría importa, porque el carril donde la IA entra es el carril donde se construye la capacidad de juzgarla. Curtis (2025) ataca la versión degradada de esa misma idea y su argumento es el complemento necesario: un régimen de todo o nada elimina las evaluaciones intermedias, y sin ellas el juicio evaluativo no tiene dónde desarrollarse de forma gradual. Su y colegas (2026) llegan al mismo lugar por revisión de literatura, listando el juicio evaluativo junto a la metacognición entre lo que la evaluación auténtica bien diseñada consigue preservar.\n\nLo que nadie en ese grupo hace es medirlo, y ahí está la tensión productiva de la página. Kadel y colegas (2024) lo postulan como principio de diseño sin datos; Neal, Grundy y Nikolic (2024) lo colocan en el nivel de rediseño de su jerarquía de controles, por encima del aislamiento y muy por encima de los detectores de IA, también sin medirlo. La única nota que lo operacionaliza es Quince y Nikolic (2026), con 64 estudiantes de ingeniería de la University of Southern Queensland: la Parte A de su evaluación les pedía analizar críticamente una salida de ChatGPT generada a propósito con un prompt pobre, identificar implicaciones faltantes, verificar alucinaciones y calidad de fuentes, y proponer mejores prompts. Las respuestas se codificaron contra un catálogo de 32 implicaciones. Es el único diseño del vault donde el ejercicio de juicio evaluativo es la tarea misma y deja rastro codificable, y conviene notar su fecha de campo, enero y febrero de 2023, cuando la universidad prohibía el uso de GenAI.\n\nContra ese conjunto normativo, Liu, Fan y Pan (2026) aportan la medición conductual que lo contradice en su supuesto más básico. En su teoría fundamentada sobre programación asistida, la delegación transaccional domina el 75 % de los prompts y se intensifica al acercarse las entregas. Más importante para esta página: documentan dos fallos de juicio evaluativo según experiencia, y son fallos distintos. Los novatos confían sin poder verificar, es decir carecen de la capacidad. Los avanzados la tienen y no la aplican al código rutinario, que aceptan acríticamente. La literatura de evaluación trata el juicio evaluativo como una competencia que se desarrolla y se acumula; estos logs muestran que tenerla no basta, porque su ejercicio depende de la presión temporal y del tipo de artefacto. Un estudiante competente a las diez de la mañana no juzga a las dos de la madrugada.\n\nLa síntesis que el conjunto sostiene, entonces, es más incómoda que la que sus autores individuales proponen. Hay acuerdo amplio y poca evidencia sobre que el juicio evaluativo sea lo que hay que proteger, y las dos notas que miden conducta apuntan en direcciones complementarias. Liu, Fan y Pan encuentran que la capacidad y su ejercicio se disocian bajo condiciones ordinarias de curso; Choi, Phung, Wu, Singla y Brooks (2025) encuentran que mover la reflexión antes de la pista casi duplica la proporción de juicios realmente emitidos, 67,3 % contra 37,5 % con p de 0,003, y que el estudiante lo agradece menos. Juntas dicen que el ejercicio del juicio depende más de dónde lo pone la actividad que de cuánta competencia acumuló el aprendiz, lo cual convierte el andamiaje en problema de diseño y lo empuja hacia el [[concepts/orden-del-turno]], que es la página donde ese eje queda indexado desde noviembre de 2026. Y deja una pregunta sin responder en el vault: ninguna de las nueve notas mide si el juicio evaluativo ejercido en una tarea sobrevive a la retirada de la estructura que lo exigía. Choi mide la emisión y el desempeño inmediato, no la posprueba diferida.",
       "path": "concepts/juicio-evaluativo.md",
-      "degree": 9
+      "degree": 11
     },
     {
       "id": "concepts/justicia-penal",
@@ -2519,7 +2519,7 @@ window.__ACADEMIC_BRAIN__ = {
       "definition": "Energía, impulso y conductas que sostienen la participación, el esfuerzo y la persistencia del estudiante en el aprendizaje; el compromiso (engagement) es multidimensional (cognitivo, conductual, emocional y de agencia) y se distingue de los resultados de aprendizaje.",
       "literature": "",
       "path": "concepts/motivacion-y-compromiso-estudiantil.md",
-      "degree": 23
+      "degree": 24
     },
     {
       "id": "concepts/nanociencia",
@@ -2982,7 +2982,7 @@ window.__ACADEMIC_BRAIN__ = {
       "definition": "Teoría y métodos de construcción, validación y análisis de instrumentos de medición psicológica y educativa; incluye fiabilidad, validez, análisis factorial (exploratorio/confirmatorio) y modelos de ecuaciones estructurales para el desarrollo de escalas.",
       "literature": "",
       "path": "concepts/psicometria.md",
-      "degree": 19
+      "degree": 20
     },
     {
       "id": "concepts/publicacion-academica",
@@ -3174,7 +3174,7 @@ window.__ACADEMIC_BRAIN__ = {
       "definition": "Persistencia del conocimiento y las habilidades a lo largo del tiempo, más allá del desempeño inmediato durante la intervención. Incluye la medición diferida (pruebas sin asistencia tras días o semanas), la transferencia a tareas nuevas y el principio de las \"dificultades deseables\": el esfuerzo costoso que fija el aprendizaje.",
       "literature": "La retención medida en diferido es la prueba que separa el desempeño del aprendizaje real, y es donde la evidencia sobre IA generativa se vuelve discriminante. Xu y colegas ya habían nombrado la brecha desempeño-competencia: la IA levanta mucho más lo que el estudiante hace mientras la usa que lo que llega a saber. Dos ensayos controlados aleatorizados con medición diferida la anclan en cifras, y a primera vista se contradicen.\n\nContractor y Reyes (2026), con 211 estudiantes evaluados sin asistencia a una semana, encuentran que el acceso a IA eleva el desempeño inmediato en 0,27 SD y que esa ganancia persiste. Barcaui (2025), con 120 estudiantes y una prueba sorpresa a los 45 días, encuentra lo opuesto: el grupo con ChatGPT retuvo 57,5 % frente al 68,5 % del grupo tradicional (d = 0,68), una muleta cognitiva que deteriora la memoria duradera.\n\nBastani y colegas (2025) rompen el empate con el diseño más limpio de la página, porque su examen sin asistencia estaba preregistrado como análisis primario y sus problemas estaban pareados con los de práctica. El brazo que recibía la respuesta de entrada subió un 48 % en la práctica y cayó un 17 % en el examen; el brazo que retenía la solución y empujaba al estudiante a producir subió un 127 % en la práctica y quedó indistinguible del control al retirar la herramienta. La diferencia entre los dos brazos no es la calidad del modelo, es el [[concepts/orden-del-turno]].\n\nLa contradicción se disuelve en el diseño. Barcaui entregó ChatGPT sin restricciones, la condición que empuja hacia la automatización. Contractor y Reyes separaron a quienes usaban la IA para entender (aumentación) de quienes le pedían que produjera el texto (automatización), y solo los primeros conservaron la habilidad al retirar la herramienta. El corolario metodológico pesa tanto como el hallazgo: la foto durante la intervención casi siempre favorece a la IA (Han 2026), y la foto una semana o mes y medio después es la que discrimina.\n\nNakamura (2026) llega después y le pone nombre teórico a lo que esos dos ensayos muestran por separado. Su tesis es que el efecto sobre el aprendizaje no es propiedad de la herramienta sino del reparto del trabajo cognitivo: delegar operaciones periféricas al objetivo de aprendizaje aumenta, delegar las constitutivas erosiona, salvo que medie procesamiento sustantivo o reconstrucción posterior. Eso reinterpreta la oposición aumentación/automatización como un caso particular de una frontera más general, y explica por qué los metaanálisis del área reportan tanta heterogeneidad: están promediando sobre repartos distintos del mismo trabajo.\n\nY Nakamura añade la pieza que vuelve incómoda la lectura optimista de esta página. Juzgar si la salida de la IA es correcta exige competencia disciplinar que el aprendiz puede no tener todavía, de modo que regular la propia descarga no es una habilidad transferible sin más. Es decir, la condición que preserva la retención, que el estudiante conserve el [[concepts/juicio-evaluativo]] sobre lo que la máquina produce, es justamente la que el novato no puede cumplir. La frontera periférico/constitutivo es además relativa al objetivo y al nivel, así que la misma operación delegada resulta inocua o dañina según el caso. Lo que el conjunto de las tres notas sostiene, entonces, no es que la IA andamiada preserve el aprendizaje, sino algo más estrecho y más verificable: la retención sobrevive cuando el estudiante emite el veredicto de calidad, y esa posibilidad depende de un nivel de competencia previa que ninguno de los tres estudios midió por separado. Ahí está el hueco del vault sobre este concepto, y se cierra con diseños que estratifiquen por competencia inicial en lugar de promediarla.",
       "path": "concepts/retencion-del-aprendizaje.md",
-      "degree": 6
+      "degree": 8
     },
     {
       "id": "concepts/retroalimentacion-con-ia",
@@ -3403,7 +3403,7 @@ window.__ACADEMIC_BRAIN__ = {
       "definition": "Dependencia excesiva o acrítica de los sistemas de IA, en la que el usuario acepta sus salidas sin verificarlas y delega en exceso el esfuerzo propio; se asocia con erosión de habilidades, pérdida de agencia y aprendizaje superficial (over-reliance).",
       "literature": "",
       "path": "concepts/sobredependencia-de-la-ia.md",
-      "degree": 28
+      "degree": 29
     },
     {
       "id": "concepts/sostenibilidad",
@@ -3617,7 +3617,7 @@ window.__ACADEMIC_BRAIN__ = {
       "definition": "Uso de sistemas de inteligencia artificial para proporcionar instrucción individualizada, retroalimentación adaptativa y orientación al estudiante de manera análoga a un tutor humano.",
       "literature": "",
       "path": "concepts/tutoria-con-ia.md",
-      "degree": 56
+      "degree": 57
     },
     {
       "id": "concepts/universidades-chinas",
@@ -14644,6 +14644,80 @@ window.__ACADEMIC_BRAIN__ = {
       ],
       "date": "2026-10-19",
       "path": "notes/papers/2026-10-01_nakamura-aumento-o-erosion-descarga-cognitiva.md",
+      "pdf_ref": ""
+    },
+    {
+      "id": "notes/papers/2026-11-27_kurc-contraverificacion-calibracion-recurso-abierto",
+      "kind": "paper",
+      "label": "Cross-verification behavior and confidence calibration in open-resource assessment with generative AI",
+      "authors": [
+        "M. Kurç",
+        "E. Dansuk",
+        "N. Tunalı"
+      ],
+      "year": "2026",
+      "venue": "JMIR Medical Education",
+      "url": "https://doi.org/10.2196/105832",
+      "doi": "10.2196/105832",
+      "keywords": [
+        "confianza-en-la-ia",
+        "alfabetizacion-en-ia",
+        "juicio-evaluativo",
+        "evaluacion-educativa",
+        "sobredependencia-de-la-ia",
+        "educacion-medica",
+        "educacion-superior"
+      ],
+      "date": "2026-11-30",
+      "path": "notes/papers/2026-11-27_kurc-contraverificacion-calibracion-recurso-abierto.md",
+      "pdf_ref": ""
+    },
+    {
+      "id": "notes/papers/2026-11-30_peh-piso-de-la-ia-informacion-del-item",
+      "kind": "paper",
+      "label": "The AI Floor: Item Information Under Unrestricted Model Access",
+      "authors": [
+        "A. Peh"
+      ],
+      "year": "2026",
+      "venue": "arXiv (preprint)",
+      "url": "https://arxiv.org/abs/2611.37080",
+      "doi": "",
+      "keywords": [
+        "psicometria",
+        "evaluacion-educativa",
+        "integridad-academica",
+        "juicio-evaluativo",
+        "retencion-del-aprendizaje",
+        "educacion-superior"
+      ],
+      "date": "2026-11-30",
+      "path": "notes/papers/2026-11-30_peh-piso-de-la-ia-informacion-del-item.md",
+      "pdf_ref": ""
+    },
+    {
+      "id": "notes/papers/2026-11-30_srijiwangsa-chatbot-farmacologia-uso-voluntario",
+      "kind": "paper",
+      "label": "A randomized comparison of a generative AI chatbot and conventional materials for antibacterial pharmacology",
+      "authors": [
+        "P. Srijiwangsa",
+        "T. Roengrit",
+        "S. Pholwat"
+      ],
+      "year": "2026",
+      "venue": "Korean Journal of Medical Education",
+      "url": "https://doi.org/10.3946/kjme.2026.219",
+      "doi": "10.3946/kjme.2026.219",
+      "keywords": [
+        "tutoria-con-ia",
+        "ensayo-controlado-aleatorio",
+        "educacion-medica",
+        "retencion-del-aprendizaje",
+        "motivacion-y-compromiso-estudiantil",
+        "educacion-superior"
+      ],
+      "date": "2026-11-30",
+      "path": "notes/papers/2026-11-30_srijiwangsa-chatbot-farmacologia-uso-voluntario.md",
       "pdf_ref": ""
     },
     {
@@ -34061,6 +34135,131 @@ window.__ACADEMIC_BRAIN__ = {
     {
       "source": "notes/papers/2026-10-01_nakamura-aumento-o-erosion-descarga-cognitiva",
       "target": "notes/papers/2026-07-09_impacto-aprendizaje-genai-rct",
+      "kind": "related"
+    },
+    {
+      "source": "notes/papers/2026-11-27_kurc-contraverificacion-calibracion-recurso-abierto",
+      "target": "concepts/confianza-en-la-ia",
+      "kind": "keyword"
+    },
+    {
+      "source": "notes/papers/2026-11-27_kurc-contraverificacion-calibracion-recurso-abierto",
+      "target": "concepts/alfabetizacion-en-ia",
+      "kind": "keyword"
+    },
+    {
+      "source": "notes/papers/2026-11-27_kurc-contraverificacion-calibracion-recurso-abierto",
+      "target": "concepts/juicio-evaluativo",
+      "kind": "keyword"
+    },
+    {
+      "source": "notes/papers/2026-11-27_kurc-contraverificacion-calibracion-recurso-abierto",
+      "target": "concepts/evaluacion-educativa",
+      "kind": "keyword"
+    },
+    {
+      "source": "notes/papers/2026-11-27_kurc-contraverificacion-calibracion-recurso-abierto",
+      "target": "concepts/sobredependencia-de-la-ia",
+      "kind": "keyword"
+    },
+    {
+      "source": "notes/papers/2026-11-27_kurc-contraverificacion-calibracion-recurso-abierto",
+      "target": "concepts/educacion-medica",
+      "kind": "keyword"
+    },
+    {
+      "source": "notes/papers/2026-11-27_kurc-contraverificacion-calibracion-recurso-abierto",
+      "target": "concepts/educacion-superior",
+      "kind": "keyword"
+    },
+    {
+      "source": "notes/papers/2026-11-27_kurc-contraverificacion-calibracion-recurso-abierto",
+      "target": "notes/papers/2026-02-09_llm-asistentes-medicos-fiabilidad-publico",
+      "kind": "related"
+    },
+    {
+      "source": "notes/papers/2026-11-27_kurc-contraverificacion-calibracion-recurso-abierto",
+      "target": "notes/papers/2026-10-01_nakamura-aumento-o-erosion-descarga-cognitiva",
+      "kind": "related"
+    },
+    {
+      "source": "notes/papers/2026-11-30_peh-piso-de-la-ia-informacion-del-item",
+      "target": "concepts/psicometria",
+      "kind": "keyword"
+    },
+    {
+      "source": "notes/papers/2026-11-30_peh-piso-de-la-ia-informacion-del-item",
+      "target": "concepts/evaluacion-educativa",
+      "kind": "keyword"
+    },
+    {
+      "source": "notes/papers/2026-11-30_peh-piso-de-la-ia-informacion-del-item",
+      "target": "concepts/integridad-academica",
+      "kind": "keyword"
+    },
+    {
+      "source": "notes/papers/2026-11-30_peh-piso-de-la-ia-informacion-del-item",
+      "target": "concepts/juicio-evaluativo",
+      "kind": "keyword"
+    },
+    {
+      "source": "notes/papers/2026-11-30_peh-piso-de-la-ia-informacion-del-item",
+      "target": "concepts/retencion-del-aprendizaje",
+      "kind": "keyword"
+    },
+    {
+      "source": "notes/papers/2026-11-30_peh-piso-de-la-ia-informacion-del-item",
+      "target": "concepts/educacion-superior",
+      "kind": "keyword"
+    },
+    {
+      "source": "notes/papers/2026-11-30_peh-piso-de-la-ia-informacion-del-item",
+      "target": "notes/papers/2026-11-30_srijiwangsa-chatbot-farmacologia-uso-voluntario",
+      "kind": "related"
+    },
+    {
+      "source": "notes/papers/2026-11-30_peh-piso-de-la-ia-informacion-del-item",
+      "target": "notes/papers/2026-11-27_kurc-contraverificacion-calibracion-recurso-abierto",
+      "kind": "related"
+    },
+    {
+      "source": "notes/papers/2026-11-30_srijiwangsa-chatbot-farmacologia-uso-voluntario",
+      "target": "concepts/tutoria-con-ia",
+      "kind": "keyword"
+    },
+    {
+      "source": "notes/papers/2026-11-30_srijiwangsa-chatbot-farmacologia-uso-voluntario",
+      "target": "concepts/ensayo-controlado-aleatorio",
+      "kind": "keyword"
+    },
+    {
+      "source": "notes/papers/2026-11-30_srijiwangsa-chatbot-farmacologia-uso-voluntario",
+      "target": "concepts/educacion-medica",
+      "kind": "keyword"
+    },
+    {
+      "source": "notes/papers/2026-11-30_srijiwangsa-chatbot-farmacologia-uso-voluntario",
+      "target": "concepts/retencion-del-aprendizaje",
+      "kind": "keyword"
+    },
+    {
+      "source": "notes/papers/2026-11-30_srijiwangsa-chatbot-farmacologia-uso-voluntario",
+      "target": "concepts/motivacion-y-compromiso-estudiantil",
+      "kind": "keyword"
+    },
+    {
+      "source": "notes/papers/2026-11-30_srijiwangsa-chatbot-farmacologia-uso-voluntario",
+      "target": "concepts/educacion-superior",
+      "kind": "keyword"
+    },
+    {
+      "source": "notes/papers/2026-11-30_srijiwangsa-chatbot-farmacologia-uso-voluntario",
+      "target": "notes/papers/2025-06-25_genai-sin-guardrails-puede-danar-aprendizaje",
+      "kind": "related"
+    },
+    {
+      "source": "notes/papers/2026-11-30_srijiwangsa-chatbot-farmacologia-uso-voluntario",
+      "target": "notes/papers/2025-06-03_tutoria-ia-supera-aprendizaje-activo-rct",
       "kind": "related"
     },
     {

@@ -17,3 +17,5 @@ Campo de investigación y práctica sobre la enseñanza y el aprendizaje en las 
 - [[notes/papers/2026-06-30_pacientes-virtuales-ia-comunicacion-odontologica]]
 - [[notes/papers/2026-07-07_never-skilling-ia-educacion-medica]]
 - [[notes/papers/2026-07-21_ia-formacion-cirugia-cardiovascular-examenes]]
+- [[notes/papers/2026-11-27_kurc-contraverificacion-calibracion-recurso-abierto]]
+- [[notes/papers/2026-11-30_srijiwangsa-chatbot-farmacologia-uso-voluntario]]
