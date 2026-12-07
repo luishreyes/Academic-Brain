@@ -100,6 +100,35 @@ No se pueden descargar figuras ni verificar DOI contra fuente primaria por HTTP.
 Quedan operativos WebSearch y el conector de PubMed, que sigue siendo la fuente
 más firme del entorno.
 
+**MEDIDO EL 2026-12-07, Y TRES COSAS DEL BLOQUE DE ABAJO QUEDAN DESMENTIDAS.** La cuota se
+reinició el 1 de diciembre como estaba anotado, y al usarla salieron tres correcciones.
+
+1. **El presupuesto es mayor que dos.** Se ejecutaron tres consultas y ninguna fue rechazada.
+   Presupueste tres y siga midiendo.
+2. **Ya no es fuente retrospectiva.** El payload declara en `provenance.pub_date_range` un
+   `latest` del **3 de diciembre de 2026**, cuatro días atrás, y devolvió dos artículos del 2 de
+   diciembre. La etiqueta de «rezago de diez a catorce días» del bloque siguiente **no se
+   sostiene**; mida la frescura cada sesión con una consulta en lugar de asumirla.
+3. **Hay un TERCER estado, y cuesta presupuesto.** El archivo distinguía dos, la cuota agotada
+   (gratis, porque `query_as_executed` llega en nulo y la búsqueda no se ejecuta) y los
+   resultados. Falta el de en medio: **`no_results` con `query_as_executed` POBLADO, que sí se
+   ejecutó, sí gastó presupuesto y puede ser un cero falso.** Una consulta larga y conjuntiva
+   devolvió cero; un reencuadre amplio del mismo tema devolvió 20 pasajes de 12 artículos. El
+   payload trae un campo `guidance` que **autoriza expresamente un reencuadre** antes de declarar
+   ausencia de cobertura, así que presupuéstelo como consulta de reserva.
+
+Dos notas menores de la misma sesión. El catálogo incluye los prefijos **`10.1111` y `10.1155`**
+(títulos Hindawi), no solo `10.1002`, y *JCAL* aparece bajo dos prefijos distintos, lo cual abre
+agujeros en una lista de exclusión construida sobre `10.1002`. Y la cadena
+`free_tier_limit_reached` aparece dentro de `render_contract`, que es la plantilla de renderizado,
+de modo que buscarla con `grep` sobre el payload da una **falsa alarma**.
+
+**Resultado publicable obtenido con ese presupuesto, y cierra un hilo de seis semanas:** el
+catálogo de Wiley **no contiene ningún estudio empírico de adulación con participantes de
+ingeniería o computación**, medido con dos formulaciones independientes. Dejó de ser un hueco del
+archivo y es un hueco de la literatura. Lo que sí trajo fue Fahy (`10.1002/aaai.70073`,
+`03 September 2026`), con 30 oficiales militares y brazo de control sin IA.
+
 **ESTADO DEL CONECTOR DE SCHOLAR GATEWAY, medido el 2026-11-16: alcanza la semana
 corriente y su presupuesto real es de DOS consultas. No reinicia hasta el 1 de
 diciembre de 2026.** **Reconfirmado el 2026-11-30:** una consulta devolvió
@@ -287,6 +316,20 @@ nuevo encima.
   en la única vía a un texto cerrado:** así se consiguieron las cifras de Wong y Qiu, desde
   `Learning-Design-Alliance/learning-wiki` (751 MB). Es fuente secundaria que transcribe, no
   el PDF, y su tubería se declara no revisada por una persona: cítese con esa salvedad.
+- **Corrección del 2026-12-07, que completa la regla de abajo: `pdat` tiene su propio modo de
+falla.** No sobregenera como `edat`, pero **sí admite artículos que salieron en línea antes de la
+ventana** y solo ahora aparecen en el número del mes; en un barrido hubo cinco que hubo que
+descartar a mano. La regla completa es acotar por `pdat` y después **comparar `publication_date`
+contra `electronic_publication_date`, decidiendo con la electrónica**. Tres advertencias de
+formulación medidas el mismo día: en la consulta de doble campo `[Title]`, las palabras
+`learning` y `training` contaminan con «machine learning» y «model training» y hunden la
+densidad, de modo que conviene quitarlas y añadir `student`, `examination`, `learners` y
+`undergraduate`; `calibration` se traduce a término MeSH y arrastra la calibración de modelos
+predictivos clínicos; y `grading` se expande a toda la familia y recoge gradación tumoral, lo que
+dejó una consulta de 100 resultados sin un solo candidato. **Consulta fija nueva, la más eficiente
+de esa sesión:** diseños cuasiexperimentales (`"quasi-experimental" OR "pre-post" OR pretest OR
+"post-test" OR crossover OR "randomly assigned" OR "control group"` cruzado con IA y con
+estudiantes, residentes o internos), que con 9 resultados dio 3 candidatos y ninguna basura.
 - **Corrección del 2026-11-16: en PubMed acote por `pdat`, no por `edat`.** Con `edat`
 hubo que descartar a mano 8 de 34 resultados cuya `publication_date` real era de agosto
 o septiembre; con `pdat` no hubo un solo descarte en más de 300 registros revisados. Y
@@ -375,6 +418,17 @@ que la regla es **publicar fecha y número con dos consultas concordantes, y exi
 tercera para el título**. Añada `s44217` (*Discover Education*) a la lista de techos: aparece
 en los resultados y nunca se ha medido.
 
+**Medidos el 2026-12-07, los cinco hacia adelante, y el de la revista más productiva es una
+trampa:** `s41239` al **2 de diciembre** (artículo 70), `s10639` al **3** (artículo 19), `s40561`
+al **30 de noviembre** (recuperó 12 días), `s40594` al **7 de diciembre** (artículo 74), y
+`s44217` al **7 de diciembre** (artículo 1456) en su primera medición, que entra fuerte y debe
+quedar fija en la lista. **La trampa de `s41239`:** su artículo 70 es una *corrección*, no
+investigación, y su último artículo de investigación es del 26 de noviembre, fuera de una ventana
+de siete días. Es decir que la revista que más rinde en este tema puede tener el techo dentro de
+la ventana y no aportar un solo candidato. **Compruebe el tipo de artículo del techo, no solo su
+fecha.** Que esta semana avanzaran las cinco no autoriza a tratarlo como piso: la regla de medir
+cada sesión, revista por revista, sigue en pie.
+
 **Y la vía del DOI de Frontiers se cayó, medido el 2026-11-23.** La forma documentada en la
 tabla de legibilidad (`"DOI 10.3389/..."` entre comillas) devolvió cero en los dos DOI
 recientes que se probaron, igual que las consultas por título exacto. Peor: el resumidor no
@@ -391,6 +445,22 @@ es que Frontiers es **legible hacia atrás por DOI con fecha publicable, y ciego
 corriente**. El cero del 2026-11-23 se midió sobre DOI que estaban por encima del techo, y
 se interpretó como caída de la vía. Distinga siempre «la ruta no funciona» de «el artículo
 está por encima del techo», porque la segunda se arregla esperando y la primera no.
+
+**Y el 2026-12-07 la MISMA ruta cambió de forma, con la lección más general del archivo.** La
+forma documentada arriba, con el prefijo literal `DOI ` dentro de las comillas, **devolvió cero
+sobre el mismo DOI de control** (`10.3389/feduc.2026.1874639`) que el 2026-11-30 devolvió
+completo, y el resumidor no declaró el vacío: ofreció DOI numéricamente cercanos. La forma que
+funciona hoy es el **DOI desnudo entre comillas más `allowed_domains` a `frontiersin.org`**, con
+la que se recuperó de primera mano la cadena entera (recibido 7 de mayo, revisado 8 de junio,
+aceptado 18 de junio, publicado 14 de julio de 2026), coincidiendo exacto con la medición
+anterior. Probar solo la forma documentada habría declarado la ruta caída por segunda semana
+seguida, que es el error que esta misma retractación corrigió.
+
+**REGLA GENERAL, y vale para toda herramienta de este archivo, no solo para Frontiers: antes de
+declarar caída una ruta, pruebe una segunda forma de la consulta contra un objeto de control que
+ya funcionó.** Son tres estados distintos y se confunden entre sí: la ruta no funciona, el objeto
+está por encima del techo, y la forma de la consulta dejó de funcionar mientras la ruta sigue
+sana.
 
 **Trampa del digesto `edtechdev/aied`, medida el 2026-11-23.** Su rezago bajó a tres días,
 mejor que las cuatro revistas de Springer, y eso confirma su ascenso. Pero el campo `created`
