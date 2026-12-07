@@ -16,7 +16,7 @@ Vault para construir una base de conocimiento académico personal. Conecta paper
 | `Noticias/` | Boletines semanales de IA en educación e ingeniería |
 | `Noticias-Biotec/` | Boletines semanales de investigación en biotecnología |
 | `rutinas/` | Prompts versionados de las dos Rutinas semanales |
-| `tools/` | Utilidades del vault (backlinks derivados). **Ojo: `tools/extraer-figuras.py`, que este archivo documenta más abajo, NO existe en el repo, medido el 2026-11-30. `docs/figuras/` tiene solo su README y ningún boletín ha usado un bloque `figura`. O se escribe la herramienta o se saca de la documentación.** |
+| `tools/` | Utilidades del vault: backlinks derivados y extracción de figuras. **`tools/extraer-figuras.py` se escribió el 2026-12-07**, después de tres meses documentado sin existir. Rasteriza con `pdftoppm` y recorta con Pillow, que es lo que hay en el entorno; el recorte va en porcentaje de la página para que no dependa de la resolución. Ningún boletín ha usado todavía un bloque `figura`, así que la herramienta está probada contra un PDF sintético y no contra un paper real. |
 
 ## Visualizador web (GitHub Pages)
 
