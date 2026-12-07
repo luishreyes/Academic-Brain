@@ -9,7 +9,7 @@ pdf_ref: wang-2026-levaduras-no-saccharomyces-cerveza.pdf
 sha256: 37d8005c405fe18ef39ab31e7afa1e40b2a13083bf37b7a8c8d6266ce4ecbcf0
 type: paper
 visibility: public
-keywords: [ingenieria-de-alimentos, metabolitos-secundarios, biologia-molecular, ingenieria-metabolica]
+keywords: [levaduras-cerveceras, ingenieria-de-alimentos, metabolitos-secundarios, biologia-molecular, ingenieria-metabolica]
 date_added: 2026-07-05
 ---
 
@@ -42,6 +42,7 @@ Se aislaron 90 cepas de granos fermentados de Baijiu y se cribaron por actividad
 - No se caracterizan a nivel genético/enzimático los determinantes de la actividad β-glucosidasa y β-liasa (solo identificación por ITS y ensayos de actividad), ni se evalúa la estabilidad de las cepas en múltiples ciclos.
 
 ## Notas relacionadas
+- [[concepts/levaduras-cerveceras]]
 - [[concepts/ingenieria-de-alimentos]]
 - [[concepts/metabolitos-secundarios]]
 - [[concepts/biologia-molecular]]

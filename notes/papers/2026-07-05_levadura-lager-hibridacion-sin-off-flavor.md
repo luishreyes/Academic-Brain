@@ -9,7 +9,7 @@ pdf_ref: nasuti-2026-levadura-lager-hibridacion.pdf
 sha256: 125e400baef87b1006c7bbc9ec4ea7c4a0be3e5e2c05cd3ce5f4155e48a12aaa
 type: paper
 visibility: public
-keywords: [ingenieria-de-alimentos, ingenieria-metabolica, biologia-molecular, evolucion-de-laboratorio, metabolitos-secundarios, genomica]
+keywords: [levaduras-cerveceras, ingenieria-de-alimentos, ingenieria-metabolica, biologia-molecular, evolucion-de-laboratorio, metabolitos-secundarios, genomica]
 date_added: 2026-07-05
 ---
 
@@ -42,6 +42,7 @@ El híbrido FM1 (previamente construido por apareamiento espora-a-espora) se som
 - La secuenciación se centró en *PAD1* y *FDC1*; otras posibles mutaciones inducidas por UV en el genoma no fueron mapeadas de forma exhaustiva.
 
 ## Notas relacionadas
+- [[concepts/levaduras-cerveceras]]
 - [[concepts/ingenieria-de-alimentos]]
 - [[concepts/ingenieria-metabolica]]
 - [[concepts/biologia-molecular]]

@@ -9,7 +9,7 @@ pdf_ref: bolanos-barbosa-2023-levadura-encapsulada-cerveza.pdf
 sha256: 778274ac9ee37e1b9c648669fe27f2b23ce6253d158a538e05adef0d2f520fb0
 type: paper
 visibility: public
-keywords: [biomateriales, ingenieria-de-alimentos, ingenieria-quimica]
+keywords: [levaduras-cerveceras, biomateriales, ingenieria-de-alimentos, ingenieria-quimica]
 date_added: 2026-06-26
 ---
 
@@ -42,6 +42,7 @@ Encapsulación de S. cerevisiae en alginato de sodio 3% / CaCl₂ 0.1 M. Ferment
 - Las diferencias sensoriales son específicas de las condiciones experimentales evaluadas
 
 ## Notas relacionadas
+- [[concepts/levaduras-cerveceras]]
 - [[concepts/biomateriales]]
 - [[concepts/ingenieria-de-alimentos]]
 - [[concepts/ingenieria-quimica]]

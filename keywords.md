@@ -296,6 +296,8 @@ Este archivo se almacena en GitHub para revisión: los cambios son visibles como
 
 ## L
 
+**levaduras-cerveceras** — Levaduras empleadas en la elaboración de cerveza y su ingeniería, incluidas las no convencionales (no-*Saccharomyces*, híbridos interespecíficos de novo) y las estrategias que modulan el perfil sensorial del producto: repertorio enzimático que libera precursores aromáticos del lúpulo y el mosto, supresión de defectos como el *phenolic off-flavor*, y co-fermentación dirigida. _Aliases: brewing yeast, levadura cervecera, non-Saccharomyces, no-Saccharomyces, lager yeast, levadura lager, Saccharomyces pastorianus, cerveza, beer, brewing, fermentación cervecera_
+
 **liderazgo-organizacional** — Capacidad de personas en posiciones de autoridad para definir visión, movilizar equipos y gestionar el cambio en organizaciones empresariales, sin fines de lucro o gubernamentales; incluye liderazgo transformacional, coaching ejecutivo y cultura de alto rendimiento. _Aliases: organizational leadership, liderazgo empresarial, executive leadership, liderazgo transformacional_
 
 **liderazgo-educativo** — Gestión, dirección y toma de decisiones en instituciones educativas; incluye el rol de directores, administradores y líderes escolares en el diseño de políticas pedagógicas y la adopción de tecnologías emergentes como la IA. _Aliases: educational leadership, school leadership, gestión educativa, administración educativa_

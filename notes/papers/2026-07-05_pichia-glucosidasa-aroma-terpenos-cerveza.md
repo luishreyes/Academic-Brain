@@ -9,7 +9,7 @@ pdf_ref: yuan-2026-pichia-glucosidasa-terpenos-cerveza.pdf
 sha256: 712f23e44e8abb34b3ed1d3bbb1bf470ab406352b069e0a3589902a10f7b700b
 type: paper
 visibility: public
-keywords: [ingenieria-de-alimentos, metabolitos-secundarios, proteinas-recombinantes, biologia-molecular, ingenieria-metabolica, modelado-molecular]
+keywords: [levaduras-cerveceras, ingenieria-de-alimentos, metabolitos-secundarios, proteinas-recombinantes, biologia-molecular, ingenieria-metabolica, modelado-molecular]
 date_added: 2026-07-05
 ---
 
@@ -42,6 +42,7 @@ Se cribaron 12 cepas no-*Saccharomyces* (varias *P. kudriavzevii*, *Wickerhamomy
 - El acoplamiento molecular es predictivo (energías de unión, sin estructura cristalográfica resuelta de la enzima), y solo se evaluaron dos glucósidos.
 
 ## Notas relacionadas
+- [[concepts/levaduras-cerveceras]]
 - [[concepts/ingenieria-de-alimentos]]
 - [[concepts/metabolitos-secundarios]]
 - [[concepts/proteinas-recombinantes]]
