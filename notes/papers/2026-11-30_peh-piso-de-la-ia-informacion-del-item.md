@@ -9,7 +9,7 @@ pdf_ref:
 sha256:
 visibility: public
 type: paper
-keywords: [psicometria, evaluacion-educativa, integridad-academica, juicio-evaluativo, retencion-del-aprendizaje, educacion-superior]
+keywords: [psicometria, evaluacion-educativa, integridad-academica, juicio-evaluativo, retencion-del-aprendizaje, educacion-superior, medida-independiente]
 date_added: 2026-11-30
 ---
 

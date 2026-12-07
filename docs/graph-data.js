@@ -6,7 +6,7 @@ window.__ACADEMIC_BRAIN__ = {
     "articles": 53,
     "books": 75,
     "fiction": 65,
-    "concepts": 220
+    "concepts": 221
   },
   "nodes": [
     {
@@ -2349,6 +2349,27 @@ window.__ACADEMIC_BRAIN__ = {
       "definition": "Paradigma de práctica clínica que integra la mejor evidencia científica disponible con la experiencia clínica y las preferencias del paciente para guiar la toma de decisiones médicas; incluye debates sobre jerarquía de evidencia, sesgos en la investigación y límites del ensayo clínico aleatorio.",
       "literature": "Makary y Offit, aunque escriben desde géneros distintos —el primero como cirujano en ejercicio, el segundo como investigador de vacunas convertido en historiador de la ciencia—, catalogan el mismo fenómeno desde ángulos complementarios: consensos médicos institucionalizados que resultaron erróneos y que tardaron décadas en corregirse. Makary documenta casos donde la recomendación oficial produjo directamente el daño que pretendía evitar: la indicación de 1999 de evitar el maní en la dieta infantil generó, según sostiene, la propia epidemia de alergia que intentaba prevenir; el abandono masivo de la terapia de reemplazo hormonal tras un estudio del NIH de 2002 malinterpretado causó, en su lectura, decenas de miles de muertes cardíacas evitables en mujeres que sí se habrían beneficiado del tratamiento. A esto suma el dogma infundado sobre el colesterol del huevo, la prescripción de antibióticos bajo el supuesto de que \"no tienen efectos secundarios\", y el error de atribuir el cáncer de ovario al propio ovario en vez de a las trompas de Falopio. Su cifra más provocadora —que el 40% de las prácticas médicas aceptadas no resistiría un escrutinio riguroso— funciona como síntesis cuantitativa de todo el catálogo.\n\nOffit documenta un patrón estructuralmente idéntico pero en la ciencia biomédica más amplia: una idea prometedora (el opio como analgésico seguro convertido en OxyContin mediante estudios manipulados; la lobotomía prefrontal, que le valió a Egas Moniz el Nobel de 1949 sin evidencia sólida de eficacia; las megadosis de vitamina C promovidas por el prestigio de Linus Pauling) se institucionaliza como dogma y la evidencia contraria queda suprimida o ignorada durante años, a veces décadas. Ambos autores coinciden en el diagnóstico causal: no es la ciencia la que falla, sino los mecanismos —prestigio individual, presión de conformidad, financiamiento sesgado hacia la industria, periodismo científico que amplifica sin escrutinio— que deberían incentivar la autocorrección temprana y no lo hacen. Makary lo llama *groupthink* médico y cultura de obediencia; Offit, dogmatismo que sustituye a la evidencia. El caso de Barry Marshall y el *H. pylori* que cita Makary —marginado por años hasta que la evidencia se volvió innegable— es el mismo arquetipo narrativo que estructura los ocho capítulos de Offit.\n\nDonde el corpus se vuelve más interesante es en su punto de fricción. Offit, al defender que la prohibición global del DDT impulsada por Rachel Carson fue una sobrecorrección que costó millones de vidas por paludismo en el mundo en desarrollo, complica la narrativa simple de \"dogma institucional vs. disidente correcto\": el reformador que desafía el consenso no es automáticamente el que tiene razón, y el propio libro reconoce que la mayoría de epidemiólogos y ecólogos rechaza esta lectura del impacto de *Silent Spring*. Es una autocrítica que Makary no se aplica a sí mismo: su libro narra con entusiasmo casos donde el disenso resultó vindicado, pero —como notan las limitaciones de ambas notas— ninguno de los dos autores examina con el mismo rigor los mecanismos por los cuales el propio sistema médico sí termina corrigiendo sus errores; documentan el fallo mejor de lo que documentan la reparación.\n\nRoach aporta una capa distinta pero convergente: una historia de cómo la evidencia médica se ha construido literalmente a partir de cuerpos, y de cómo el tabú cultural —no la falta de método científico— ha sido históricamente la barrera principal para generarla. El robo de cadáveres en la Gran Bretaña del siglo XIX (el caso Burke y Hare) surgió porque la oferta legal de cuerpos para las escuelas de anatomía no alcanzaba a cubrir la demanda de conocimiento médico verificable; los maniquíes de prueba de impacto hechos con cadáveres desde los años cincuenta generaron, mediante observación empírica directa y no por deducción teórica, la evidencia que fundamenta cinturones de seguridad y zonas de deformación controlada. Leído junto a Makary y Offit, el patrón compartido por los tres libros es que la medicina basada en evidencia no avanza por default: requiere superar activamente barreras no científicas —tabú cultural en Roach, prestigio y conformidad institucional en Makary y Offit— y esas mismas barreras, cuando ceden, tienden a hacerlo tarde y por presión externa, no por autocorrección interna del sistema.",
       "path": "concepts/medicina-basada-en-evidencia.md",
+      "degree": 5
+    },
+    {
+      "id": "concepts/medida-independiente",
+      "kind": "concept",
+      "label": "medida independiente",
+      "keyword": "medida-independiente",
+      "aliases": [
+        "independent measure",
+        "medida independiente",
+        "prueba sin asistencia",
+        "unassisted assessment",
+        "AI-free assessment",
+        "medición con la herramienta retirada",
+        "tool-removed measurement",
+        "delayed unassisted test",
+        "piso de la IA"
+      ],
+      "definition": "Criterio de diseño por el cual el desempeño se mide con la herramienta de IA retirada, en una tarea que el estudiante resuelve sin asistencia, de modo que el resultado informe sobre la capacidad instalada en la persona y no sobre el sistema compuesto por persona y modelo. Se instancia cuando un estudio declara una prueba sin asistencia, una medición diferida o un brazo de retirada, y se incumple cuando la única medida se toma con el modelo delante.",
+      "literature": "Esta página nace de una constatación de conteo, no de una tesis. Li y colegas (2026) revisaron 93 estudios empíricos sobre IA generativa y aprendizaje, y encontraron que 69 jamás toman una medida con la herramienta retirada: el desempeño que reportan es el del binomio estudiante más modelo, y se lee como si fuera el del estudiante. Eso convierte el criterio en el filtro más barato y más discriminante que se le puede aplicar a la literatura del área, porque decide por sí solo si un resultado habla de aprendizaje o de productividad asistida.\n\nLos cuatro trabajos del vault que sí la toman muestran para qué sirve. Bastani y colegas (2025) tienen el diseño más limpio, con el examen sin asistencia preregistrado como análisis primario y los problemas del examen pareados con los de práctica: el brazo que recibía la respuesta de entrada subió un 48 % mientras practicaba y cayó un 17 % al retirarle la herramienta, y el brazo que retenía la solución subió un 127 % en la práctica y quedó indistinguible del control en el examen. Las dos cifras del mismo estudio son la demostración de que la medida con la máquina encendida y la medida con la máquina apagada pueden apuntar en direcciones opuestas dentro de un mismo experimento. Barcaui (2025), con una prueba sorpresa a los 45 días, encontró 57,5 % de retención en el grupo con ChatGPT contra 68,5 % en el tradicional. Contractor y Reyes (2026), evaluando a 211 estudiantes sin asistencia a una semana, hallaron lo contrario, una ganancia de 0,27 SD que persiste, y la diferencia con Barcaui está en que separaron el uso para entender del uso para producir. Kosmyna y colegas (2025) añadieron la vía fisiológica, con conectividad neuronal más débil y peor recuerdo del propio texto en escritura asistida.\n\nPeh (2026) llega al mismo requisito por la puerta de la psicometría, y es la derivación que convierte el criterio en algo más que una preferencia metodológica. Si no se puede impedir el acceso al modelo, cada ítem adquiere un piso igual a la tasa de acierto del copiador, formalmente la asíntota inferior de un modelo logístico de tres parámetros, con la diferencia de que no vale 0,25 por haber cuatro opciones sino lo que el modelo acierte. La información que el ítem aporta sobre la habilidad se multiplica entonces por un factor de 1 − c / P(θ), de modo que la prueba pierde discriminación primero en los ítems fáciles y en los estudiantes de habilidad baja, que es donde más se necesita. Dicho de otro modo: sin una medición tomada con el modelo apagado el instrumento deja de significar algo, y eso no depende de que el estudiante copie. Las simulaciones de Peh, con un solo aprobado entre 155 copiadores simples sobre unas setecientas corridas, sugieren que lo que rompe la prueba no es el copiado ingenuo, es que el piso suba sin que nadie lo mida.\n\nEl límite de la página está en el otro extremo del criterio. Una medida independiente dice si quedó capacidad instalada, pero no dice cómo se instaló, y los estudios que la toman suelen ser los que menos describen el reparto del trabajo durante la actividad. Kurç (2026) deja ver el hueco desde fuera: la frecuencia con que el estudiante contraverifica lo que el modelo le dice predijo su puntaje con fuerza, mientras la cantidad de uso no predijo nada, y la calibración resultó peor justamente entre quienes ya habían cursado la electiva de inteligencia artificial. Es decir, el proceso que produce el resultado en la prueba sin asistencia es un verbo, no una dosis, y ninguno de los cuatro estudios con medida independiente lo registró. El diseño que cierra este hueco mide dos veces, con la herramienta y sin ella, y además observa qué hizo la persona mientras la tenía delante.",
+      "path": "concepts/medida-independiente.md",
       "degree": 5
     },
     {
@@ -6940,34 +6961,6 @@ window.__ACADEMIC_BRAIN__ = {
       "pdf_ref": "torres-vanegas-2024-omv-gfp-ecoli.pdf"
     },
     {
-      "id": "notes/papers/2024-11-26_alinear-evaluaciones-era-ia-generativa",
-      "kind": "article",
-      "label": "Aligning our assessments to the age of generative AI",
-      "authors": [
-        "Adam Bridgeman",
-        "Ruth Weeks",
-        "Danny Liu"
-      ],
-      "year": "2024",
-      "venue": "Teaching@Sydney (University of Sydney, Educational Innovation)",
-      "url": "https://educational-innovation.sydney.edu.au/teaching@sydney/aligning-our-assessments-to-the-age-of-generative-ai/",
-      "doi": "",
-      "keywords": [
-        "evaluacion-educativa",
-        "integridad-academica",
-        "inteligencia-artificial",
-        "educacion-superior",
-        "regulacion-de-ia",
-        "alfabetizacion-en-ia",
-        "futuro-del-trabajo",
-        "supervision-humana",
-        "juicio-evaluativo"
-      ],
-      "date": "2026-06-27",
-      "path": "notes/papers/2024-11-26_alinear-evaluaciones-era-ia-generativa.md",
-      "pdf_ref": "bridgeman_2024_aligning-assessments-genai.pdf"
-    },
-    {
       "id": "notes/papers/2024-12-02_cpp-posicion-captacion-magnetita",
       "kind": "paper",
       "label": "Evaluating the impact of cell-penetrating motif position on the cellular uptake of magnetite nanoparticles",
@@ -8825,7 +8818,8 @@ window.__ACADEMIC_BRAIN__ = {
         "evaluacion-educativa",
         "futuro-del-trabajo",
         "retencion-del-aprendizaje",
-        "orden-del-turno"
+        "orden-del-turno",
+        "medida-independiente"
       ],
       "date": "2026-06-28",
       "path": "notes/papers/2025-06-25_genai-sin-guardrails-puede-danar-aprendizaje.md",
@@ -9770,7 +9764,8 @@ window.__ACADEMIC_BRAIN__ = {
         "descarga-cognitiva",
         "sobredependencia-de-la-ia",
         "retencion-del-aprendizaje",
-        "educacion-superior"
+        "educacion-superior",
+        "medida-independiente"
       ],
       "date": "2026-07-13",
       "path": "notes/papers/2025-11-29_chatgpt-muleta-cognitiva-retencion.md",
@@ -12796,7 +12791,8 @@ window.__ACADEMIC_BRAIN__ = {
         "evaluacion-educativa",
         "procesamiento-de-lenguaje-natural",
         "psicologia-educativa",
-        "orden-del-turno"
+        "orden-del-turno",
+        "medida-independiente"
       ],
       "date": "2026-06-28",
       "path": "notes/papers/2026-06-28_brain-on-chatgpt-deuda-cognitiva.md",
@@ -14527,7 +14523,8 @@ window.__ACADEMIC_BRAIN__ = {
         "tutoria-con-ia",
         "evaluacion-educativa",
         "motivacion-y-compromiso-estudiantil",
-        "educacion-superior"
+        "educacion-superior",
+        "medida-independiente"
       ],
       "date": "2026-07-13",
       "path": "notes/papers/2026-07-09_impacto-aprendizaje-genai-rct.md",
@@ -14689,7 +14686,8 @@ window.__ACADEMIC_BRAIN__ = {
         "integridad-academica",
         "juicio-evaluativo",
         "retencion-del-aprendizaje",
-        "educacion-superior"
+        "educacion-superior",
+        "medida-independiente"
       ],
       "date": "2026-11-30",
       "path": "notes/papers/2026-11-30_peh-piso-de-la-ia-informacion-del-item.md",
@@ -15113,6 +15111,34 @@ window.__ACADEMIC_BRAIN__ = {
       "date": "2026-06-28",
       "path": "notes/articles/2024-10-25_abet-eac-criterios-acreditacion-ingenieria-2025-2026.md",
       "pdf_ref": "abet_2025_eac-criteria-2025-2026.pdf"
+    },
+    {
+      "id": "notes/articles/2024-11-26_alinear-evaluaciones-era-ia-generativa",
+      "kind": "article",
+      "label": "Aligning our assessments to the age of generative AI",
+      "authors": [
+        "Adam Bridgeman",
+        "Ruth Weeks",
+        "Danny Liu"
+      ],
+      "year": "2024",
+      "venue": "Teaching@Sydney (University of Sydney, Educational Innovation)",
+      "url": "https://educational-innovation.sydney.edu.au/teaching@sydney/aligning-our-assessments-to-the-age-of-generative-ai/",
+      "doi": "",
+      "keywords": [
+        "evaluacion-educativa",
+        "integridad-academica",
+        "inteligencia-artificial",
+        "educacion-superior",
+        "regulacion-de-ia",
+        "alfabetizacion-en-ia",
+        "futuro-del-trabajo",
+        "supervision-humana",
+        "juicio-evaluativo"
+      ],
+      "date": "2026-06-27",
+      "path": "notes/articles/2024-11-26_alinear-evaluaciones-era-ia-generativa.md",
+      "pdf_ref": "bridgeman_2024_aligning-assessments-genai.pdf"
     },
     {
       "id": "notes/articles/2024-12-20_riesgo-recompensa-genai-evaluacion",
@@ -22833,51 +22859,6 @@ window.__ACADEMIC_BRAIN__ = {
       "kind": "keyword"
     },
     {
-      "source": "notes/papers/2024-11-26_alinear-evaluaciones-era-ia-generativa",
-      "target": "concepts/evaluacion-educativa",
-      "kind": "keyword"
-    },
-    {
-      "source": "notes/papers/2024-11-26_alinear-evaluaciones-era-ia-generativa",
-      "target": "concepts/integridad-academica",
-      "kind": "keyword"
-    },
-    {
-      "source": "notes/papers/2024-11-26_alinear-evaluaciones-era-ia-generativa",
-      "target": "concepts/inteligencia-artificial",
-      "kind": "keyword"
-    },
-    {
-      "source": "notes/papers/2024-11-26_alinear-evaluaciones-era-ia-generativa",
-      "target": "concepts/educacion-superior",
-      "kind": "keyword"
-    },
-    {
-      "source": "notes/papers/2024-11-26_alinear-evaluaciones-era-ia-generativa",
-      "target": "concepts/regulacion-de-ia",
-      "kind": "keyword"
-    },
-    {
-      "source": "notes/papers/2024-11-26_alinear-evaluaciones-era-ia-generativa",
-      "target": "concepts/alfabetizacion-en-ia",
-      "kind": "keyword"
-    },
-    {
-      "source": "notes/papers/2024-11-26_alinear-evaluaciones-era-ia-generativa",
-      "target": "concepts/futuro-del-trabajo",
-      "kind": "keyword"
-    },
-    {
-      "source": "notes/papers/2024-11-26_alinear-evaluaciones-era-ia-generativa",
-      "target": "concepts/supervision-humana",
-      "kind": "keyword"
-    },
-    {
-      "source": "notes/papers/2024-11-26_alinear-evaluaciones-era-ia-generativa",
-      "target": "concepts/juicio-evaluativo",
-      "kind": "keyword"
-    },
-    {
       "source": "notes/papers/2024-12-02_cpp-posicion-captacion-magnetita",
       "target": "concepts/nanociencia",
       "kind": "keyword"
@@ -25408,6 +25389,11 @@ window.__ACADEMIC_BRAIN__ = {
       "kind": "keyword"
     },
     {
+      "source": "notes/papers/2025-06-25_genai-sin-guardrails-puede-danar-aprendizaje",
+      "target": "concepts/medida-independiente",
+      "kind": "keyword"
+    },
+    {
       "source": "notes/papers/2025-06-27_adapting-university-policies-genai",
       "target": "concepts/educacion-superior",
       "kind": "keyword"
@@ -26870,6 +26856,11 @@ window.__ACADEMIC_BRAIN__ = {
     {
       "source": "notes/papers/2025-11-29_chatgpt-muleta-cognitiva-retencion",
       "target": "concepts/educacion-superior",
+      "kind": "keyword"
+    },
+    {
+      "source": "notes/papers/2025-11-29_chatgpt-muleta-cognitiva-retencion",
+      "target": "concepts/medida-independiente",
       "kind": "keyword"
     },
     {
@@ -31438,6 +31429,11 @@ window.__ACADEMIC_BRAIN__ = {
       "kind": "keyword"
     },
     {
+      "source": "notes/papers/2026-06-28_brain-on-chatgpt-deuda-cognitiva",
+      "target": "concepts/medida-independiente",
+      "kind": "keyword"
+    },
+    {
       "source": "notes/papers/2026-06-28_chatgpt-acceso-digital-desigualdad-global",
       "target": "concepts/inteligencia-artificial",
       "kind": "keyword"
@@ -33934,6 +33930,11 @@ window.__ACADEMIC_BRAIN__ = {
     },
     {
       "source": "notes/papers/2026-07-09_impacto-aprendizaje-genai-rct",
+      "target": "concepts/medida-independiente",
+      "kind": "keyword"
+    },
+    {
+      "source": "notes/papers/2026-07-09_impacto-aprendizaje-genai-rct",
       "target": "notes/papers/2025-11-29_chatgpt-muleta-cognitiva-retencion",
       "kind": "related"
     },
@@ -34210,6 +34211,11 @@ window.__ACADEMIC_BRAIN__ = {
     {
       "source": "notes/papers/2026-11-30_peh-piso-de-la-ia-informacion-del-item",
       "target": "concepts/educacion-superior",
+      "kind": "keyword"
+    },
+    {
+      "source": "notes/papers/2026-11-30_peh-piso-de-la-ia-informacion-del-item",
+      "target": "concepts/medida-independiente",
       "kind": "keyword"
     },
     {
@@ -34785,6 +34791,51 @@ window.__ACADEMIC_BRAIN__ = {
     {
       "source": "notes/articles/2024-10-25_abet-eac-criterios-acreditacion-ingenieria-2025-2026",
       "target": "concepts/sostenibilidad",
+      "kind": "keyword"
+    },
+    {
+      "source": "notes/articles/2024-11-26_alinear-evaluaciones-era-ia-generativa",
+      "target": "concepts/evaluacion-educativa",
+      "kind": "keyword"
+    },
+    {
+      "source": "notes/articles/2024-11-26_alinear-evaluaciones-era-ia-generativa",
+      "target": "concepts/integridad-academica",
+      "kind": "keyword"
+    },
+    {
+      "source": "notes/articles/2024-11-26_alinear-evaluaciones-era-ia-generativa",
+      "target": "concepts/inteligencia-artificial",
+      "kind": "keyword"
+    },
+    {
+      "source": "notes/articles/2024-11-26_alinear-evaluaciones-era-ia-generativa",
+      "target": "concepts/educacion-superior",
+      "kind": "keyword"
+    },
+    {
+      "source": "notes/articles/2024-11-26_alinear-evaluaciones-era-ia-generativa",
+      "target": "concepts/regulacion-de-ia",
+      "kind": "keyword"
+    },
+    {
+      "source": "notes/articles/2024-11-26_alinear-evaluaciones-era-ia-generativa",
+      "target": "concepts/alfabetizacion-en-ia",
+      "kind": "keyword"
+    },
+    {
+      "source": "notes/articles/2024-11-26_alinear-evaluaciones-era-ia-generativa",
+      "target": "concepts/futuro-del-trabajo",
+      "kind": "keyword"
+    },
+    {
+      "source": "notes/articles/2024-11-26_alinear-evaluaciones-era-ia-generativa",
+      "target": "concepts/supervision-humana",
+      "kind": "keyword"
+    },
+    {
+      "source": "notes/articles/2024-11-26_alinear-evaluaciones-era-ia-generativa",
+      "target": "concepts/juicio-evaluativo",
       "kind": "keyword"
     },
     {

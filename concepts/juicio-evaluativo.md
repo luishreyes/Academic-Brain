@@ -19,9 +19,9 @@ Contra ese conjunto normativo, Liu, Fan y Pan (2026) aportan la medición conduc
 La síntesis que el conjunto sostiene, entonces, es más incómoda que la que sus autores individuales proponen. Hay acuerdo amplio y poca evidencia sobre que el juicio evaluativo sea lo que hay que proteger, y las dos notas que miden conducta apuntan en direcciones complementarias. Liu, Fan y Pan encuentran que la capacidad y su ejercicio se disocian bajo condiciones ordinarias de curso; Choi, Phung, Wu, Singla y Brooks (2025) encuentran que mover la reflexión antes de la pista casi duplica la proporción de juicios realmente emitidos, 67,3 % contra 37,5 % con p de 0,003, y que el estudiante lo agradece menos. Juntas dicen que el ejercicio del juicio depende más de dónde lo pone la actividad que de cuánta competencia acumuló el aprendiz, lo cual convierte el andamiaje en problema de diseño y lo empuja hacia el [[concepts/orden-del-turno]], que es la página donde ese eje queda indexado desde noviembre de 2026. Y deja una pregunta sin responder en el vault: ninguna de las nueve notas mide si el juicio evaluativo ejercido en una tarea sobrevive a la retirada de la estructura que lo exigía. Choi mide la emisión y el desempeño inmediato, no la posprueba diferida.
 
 ## Notas que usan este concepto
+- [[notes/articles/2024-11-26_alinear-evaluaciones-era-ia-generativa]]
 - [[notes/articles/2024-12-20_riesgo-recompensa-genai-evaluacion]]
 - [[notes/papers/2024-01-01_crafting-tomorrows-evaluations-genai]]
-- [[notes/papers/2024-11-26_alinear-evaluaciones-era-ia-generativa]]
 - [[notes/papers/2025-03-18_two-lane-todo-o-nada-genai-evaluacion]]
 - [[notes/papers/2025-10-09_cognitive-mirror-metacognicion-ia]]
 - [[notes/papers/2025-12-04_reflection-satisfaction-tradeoff-hints-ia]]

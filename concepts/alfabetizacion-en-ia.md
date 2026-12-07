@@ -11,6 +11,7 @@ Conjunto de competencias necesarias para comprender, evaluar críticamente y usa
 ## Notas que usan este concepto
 - [[notes/articles/2024-01-01_unesco-marco-competencias-ia-estudiantes]]
 - [[notes/articles/2024-08-13_dawn-genai-quimica-educacion]]
+- [[notes/articles/2024-11-26_alinear-evaluaciones-era-ia-generativa]]
 - [[notes/articles/2025-05-01_marco-alfabetizacion-ia-educacion-escolar]]
 - [[notes/articles/2025-07-31_alfabetizacion-competencia-ia]]
 - [[notes/articles/2025-11-26_impacto-ia-empleo-graduados]]
@@ -28,7 +29,6 @@ Conjunto de competencias necesarias para comprender, evaluar críticamente y usa
 - [[notes/papers/2024-06-28_teacher-copilot-llm-integrar-ia]]
 - [[notes/papers/2024-07-01_prompting-quimica-preservice]]
 - [[notes/papers/2024-09-02_marco-roles-competencias-ia-ingenieria]]
-- [[notes/papers/2024-11-26_alinear-evaluaciones-era-ia-generativa]]
 - [[notes/papers/2024-12-03_scaffold-or-crutch-genai-stem]]
 - [[notes/papers/2024-12-31_genai-transforma-evaluacion-educacion-superior]]
 - [[notes/papers/2025-01-01_curso-basico-ia-alfabetizacion-empoderamiento]]
