@@ -472,6 +472,14 @@ reescribió frontmatter en masa. El filtro correcto es `published` con fecha com
 demás queda sin fechar. La citación con DOI vive al final de cada artículo bajo `## Citation`
 y sí es fiable.
 
+**Medido el 2026-12-07: rezago CERO.** Último commit del mismo día a las 03:48 y artículo más
+reciente con `published` del 7 de diciembre. Es el mejor rezago que se le ha medido, por debajo de
+los tres días del 23 de noviembre, y mejor que las cinco revistas de Springer. La trampa del campo
+`published` se confirma otra vez, ahora con el denominador completo: **solo 427 de 2.914 artículos
+declaran fecha completa en `published`**, y de los 12 que caen en una ventana de siete días, ocho
+traen `created` del día del commit de ingesta. El filtro correcto sigue siendo `published` con
+fecha completa.
+
 **El archivo de RSS de arXiv puede faltar días enteros, no solo venir vacío. Medido el
 2026-11-23 por dos agentes independientes.** Los archivos del 17, 18, 19 y 20 de noviembre
 **no existen** en ninguna de las siete categorías. Es un tercer modo de falla, distinto del
@@ -507,6 +515,19 @@ genuino; lun 30 `2611.34954`-`2611.37957` (569). El jueves 26 fue Acción de Gra
 lunes 30 trae aproximadamente el doble de un lunes normal, compatible con absorción del
 viernes sin forma de confirmarlo. Bandas contiguas, ningún identificador huérfano, nada que
 fechar por intervalo.
+
+Bandas del 30 de noviembre al 7 de diciembre de 2026, solo `announce_type=new`, sobre siete
+categorías: lun 30 nov `2611.34954`-`2611.37957` (569, **coincide exacto** con la medición de la
+semana anterior, lo cual valida que dos tuberías de parseo independientes dan el mismo número);
+mar 1 dic `2611.37960`-`2611.41910` (716); mié 2 dic `2612.00002`-`2612.02456` (468); jue 3 dic
+`2612.02458`-`2612.04357` (310); vie 4 dic `2612.04365`-`2612.06321` (349); lun 7 dic
+`2612.06323`-`2612.07984` (294). Total 2.706 entradas únicas. **Semana limpia: ninguno de los
+cuatro modos de falla apareció dentro de la ventana.** Las seis comprobaciones de deduplicación
+por identificador contra el día anterior dieron solape **cero**, bandas contiguas sin huérfanos, y
+el sábado 5 y el domingo 6 traen el archivo vacío de 892 bytes en las siete categorías, que es lo
+esperado por los `skipDays`. Haga igual la comprobación cada semana: que la semana anterior
+fallara de cuatro formas distintas y esta de ninguna es precisamente la razón por la que no se
+puede asumir ni lo uno ni lo otro.
 
 **Dos reglas sobre las listas de exclusión, medidas el 2026-11-30.** El patrón suelto
 `\d{4}\.\d{4,5}` devuelve 215 cadenas en `Noticias/` de las que **82 son falsos
