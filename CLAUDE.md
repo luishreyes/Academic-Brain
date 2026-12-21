@@ -87,7 +87,7 @@ publicación se puede verificar.
 | Sello | Estado | Cómo leerlo |
 |---|---|---|
 | Frontiers | legible solo para **verificar**, no para barrer | **Corregido el 2026-10-12:** la línea del encabezado del PDF está indexada, pero solo se recupera cuando la consulta **lleva el DOI**: `"DOI 10.3389/frai.2026.1863666"` devuelve `TYPE Original Research PUBLISHED 13 July 2026 DOI ...`. Con la frase del encabezado más palabras de tema, el resumidor descarta las comillas y responde temáticamente: nueve consultas cubriendo los siete días de una ventana no devolvieron un solo artículo nuevo. Sirve para comprobar la fecha de un DOI que ya se tiene |
-| MDPI | legible hacia atrás, ciego en la quincena corriente | hasta principios de septiembre devuelve las líneas Recibido/Revisado/Aceptado/Publicado intactas. Para las dos últimas semanas, dieciocho consultas por volumen, prefijo de DOI, URL de número y frase del encabezado devolvieron solo convocatorias y números viejos. Cuente con un rezago de unas dos semanas |
+| MDPI | legible hacia atrás, y el 2026-12-21 **alcanzó la quincena corriente** | hasta principios de septiembre devuelve las líneas Recibido/Revisado/Aceptado/Publicado intactas. Para las dos últimas semanas, dieciocho consultas por volumen, prefijo de DOI, URL de número y frase del encabezado devolvieron solo convocatorias y números viejos; durante meses el rezago fue de unas dos semanas. **Corrección del 2026-12-21: `10.3390/educsci16122159` devolvió el 15 de diciembre de 2026, seis días atrás, confirmado por `edtechdev/aied`, y el número de artículo más alto visto fue el 2168.** El rezago de dos semanas NO se sostuvo esa sesión. Lo que sí falló fue el desglose Recibido/Revisado/Aceptado, que una consulta dirigida no recuperó. Mídalo de nuevo antes de darlo por cambiado |
 | Elsevier | inútil para fechas **por buscador**; PubMed sí las da | el buscador devuelve título e identificador, nunca la fecha de publicación en línea. **Corregido el 2026-10-12:** para revistas biomédicas indexadas, el conector de PubMed entrega esa fecha de primera mano. Pruebe PubMed antes de declararla inobtenible |
 | Taylor & Francis | no confiable **por buscador**; PubMed sí la da | lo reciente aparece como volumen 0 número 0 y el resumidor rellena el hueco inventando. La prohibición de publicar fechas de T&F vale para la vía del buscador. **Corregido el 2026-10-12:** por PubMed sí es publicable (así se fechó Hart, `10.1080/0142159X.2026.2743049`, el 8 de octubre) |
 | IEEE | ciego | un resultado negativo aquí es evidencia débil, dígalo así |
@@ -99,6 +99,36 @@ puede resolver directamente para comprobarlo.
 No se pueden descargar figuras ni verificar DOI contra fuente primaria por HTTP.
 Quedan operativos WebSearch y el conector de PubMed, que sigue siendo la fuente
 más firme del entorno.
+
+**MEDIDO EL 2026-12-21: el presupuesto llegó a CUATRO consultas, y el rezago del nicho de ingeniería
+que se midió la semana pasada QUEDA DESMENTIDO, con un matiz que lo reemplaza y es más útil.** Se
+ejecutaron las cuatro, todas con `query_as_executed` poblado, ninguna rechazada, ninguna con
+`no_results`, y el campo `guidance` llegó **nulo** en las cuatro, así que no hubo que reencuadrar.
+El presupuesto sube cada vez que se mide: dos el 16 de noviembre, tres el 7 de diciembre, cuatro
+hoy. Anótese como «al menos cuatro, siga midiendo».
+
+1. **El rezago del nicho NO se sostiene.** El 14 de diciembre la consulta dirigida a estudios con
+   estudiantes de ingeniería y computación declaró un `latest` del 30 de septiembre con *Computer
+   Applications in Engineering Education* topando el 12 de julio. Hoy la misma clase de consulta
+   declaró el **18 de diciembre**, dentro de la ventana, y devolvió *CAE* fechada el **17 de
+   diciembre** (`10.1002/cae.70304`) y el **1 de diciembre** (`10.1002/cae.70300`).
+2. **EL MATIZ QUE LO REEMPLAZA, y es la medición conceptual de la sesión: el `latest` varía por
+   FORMULACIÓN, no solo por tema.** Dentro de la misma sesión y el mismo sello, una consulta topó
+   *CAE* el 16 de septiembre y otra el 17 de diciembre, tres meses más arriba. **El `latest` del
+   payload es el del conjunto devuelto por esa redacción concreta, no el del tema ni el del
+   catálogo. Una sola consulta no mide la frescura de un sello; mide la de su propio resultado.**
+   Corolario operativo: un techo bajo no autoriza a declarar ciego un sello, hay que reformular.
+3. Techos declarados por consulta ese día: ingeniería y computación con brazo sin IA, **18 dic**
+   (20 pasajes / 5 artículos); validez de instrumentos y calificación automática, 10 dic (20/16);
+   retirada de la herramienta y descarga cognitiva, **18 dic** (20/9); asistentes de código en
+   cursos de CS, 1 dic (20/7). Las consultas 2 y 4 no aportaron un solo candidato en ventana, de
+   modo que el rendimiento se concentró en las otras dos.
+4. **Lo que destapó el cambio de alcance, y es una falla del método del boletín, no del catálogo:**
+   dos cuasiexperimentos de *CAE* en aula de ingeniería llevaban meses publicados e invisibles. He,
+   `10.1002/cae.70262`, 31 de agosto, 192 estudiantes de Señales y Sistemas; y Lan,
+   `10.1002/cae.70271`, 16 de septiembre, 90 estudiantes de Python con 45 y 45. Las exclusiones de
+   catálogo se sostuvieron: todo de `onlinelibrary.wiley.com`, prefijos `10.1002`, `10.1111` y
+   `10.1155`, nada de Elsevier, IEEE ni Taylor & Francis.
 
 **MEDIDO EL 2026-12-14: alcanza el 11 de diciembre, lo más fresco que se le ha medido, PERO LA
 FRESCURA NO ES UNIFORME POR TEMA.** Dos consultas, ninguna rechazada. La primera declaró en
@@ -330,6 +360,41 @@ nuevo encima.
   en la única vía a un texto cerrado:** así se consiguieron las cifras de Wong y Qiu, desde
   `Learning-Design-Alliance/learning-wiki` (751 MB). Es fuente secundaria que transcribe, no
   el PDF, y su tubería se declara no revisada por una persona: cítese con esa salvedad.
+- **MODO DE FALLA INVERSO DE `pdat`, medido el 2026-12-21: la fecha puede venir en el FUTURO.**
+  Feitosa (PMID 43203154, `10.1080/10872981.2026.2697098`, *Medical Education Online*) declara
+  `publication_date` **2027 Dec 31** con `electronic_publication_date` 2026-12-17. Decidir con la
+  electrónica lo salva; decidir con la otra lo habría tirado un año adelante. Las revistas que
+  fechan por volumen ponen el 31 de diciembre del año de cierre. **La regla «decida con la
+  electrónica» vale en las dos direcciones, no solo para descartar lo viejo.**
+- **Y la comparación de los dos campos NO ATRAPA TODO: cuando ambos traen la fecha del número, el
+  registro puede seguir siendo viejo.** PMID 42082322 (`10.1136/bjo-2024-327060`) declara las dos
+  fechas el 2026-12-15 con un DOI de 2024, igual que tres editoriales y cartas del número de enero
+  (42562591, 42350085, 42209143). **Señal barata de detección: el PMID muy por debajo de la banda de
+  la semana** (42.1x contra 43.2x). Un PMID fuera de banda exige verificar la fecha por otra vía
+  antes de publicarla.
+- **`assessment` es el término a sacrificar en la consulta fija B**, medido el 2026-12-21. Es el que
+  mete la IA clínica que hunde la densidad: dolor neonatal, OCT, vasos retinianos, análisis nasal,
+  cutout de tornillo femoral, balance de rodilla robótica. Los otros nueve términos educativos
+  rindieron limpio. Rendimiento de esa sesión, cinco consultas por `pdat`, 70 registros únicos, 3
+  descartes: A por revista 10/0, B doble `[Title]` 54/3, C cuasiexperimentales 5/0, D descarga
+  cognitiva y adulación 6/0, E calificación automática y psicometría 9/0.
+- **Dos consultas libres nuevas que merecen quedar fijas.** La de descarga cognitiva y adulación
+  (`"cognitive offloading" OR sycophancy OR sycophantic OR deskilling OR "knowledge retention" OR
+  "delayed post-test" OR "transfer test" OR "germane load"` cruzada con IA) dio 6 resultados y el
+  único texto de la ventana que mide transferencia lejana. La de calificación automática y
+  psicometría dio 9 con 2 candidatos, pero **`psychometric` se expande al MeSH `Psychometrics` y
+  `examination` a `Physical Examination`**, lo que metió tres registros de ruido puro; acótelos al
+  título si se repite.
+- **Las diez abreviaturas de la consulta fija A sobreviven al `query_translation`**, confirmado el
+  2026-12-21, incluidas `"Adv Health Sci Educ Theory Pract"[Journal]` y `"Acta Psychol (Amst)"`,
+  que se normaliza a `"acta psychol amst"[Journal]` y **sí se busca**. La corrección del 2026-11-23
+  quedó asentada. Pero **seis de las diez revistas no aportaron nada** en la ventana: todo salió de
+  *JMIR Med Educ* (4), *Acta Psychologica* (3), *J Surg Educ* (2) y *Adv Health Sci Educ* (1).
+- **Hueco medido y ya van varias semanas: adulación del modelo con participantes reales, orden del
+  turno y pruebas con la herramienta retirada NO existen como desenlace medido en PubMed.** La
+  adulación solo aparece nombrada como riesgo en revisiones. Deje de gastar consultas en buscarla
+  aquí; es hueco de literatura, no de buscador. Y en 70 registros, cero educación en ingeniería,
+  computación o programación, lo cual confirma por enésima vez la regla de no consultar eso aquí.
 - **Corrección del 2026-12-07, que completa la regla de abajo: `pdat` tiene su propio modo de
 falla.** No sobregenera como `edat`, pero **sí admite artículos que salieron en línea antes de la
 ventana** y solo ahora aparecen en el número del mes; en un barrido hubo cinco que hubo que
@@ -432,6 +497,23 @@ que la regla es **publicar fecha y número con dos consultas concordantes, y exi
 tercera para el título**. Añada `s44217` (*Discover Education*) a la lista de techos: aparece
 en los resultados y nunca se ha medido.
 
+**MEDIDOS EL 2026-12-21, y la trampa de `s40594` se INVIRTIÓ respecto de la semana pasada.**
+`s41239` al **17 de diciembre** (artículo 73, y esta vez sí es investigación, 3 de 3 consultas
+concordantes en fecha, número y título); `s10639` **quieta** en el 9 de diciembre (artículo 23,
+idéntica a la medición anterior); `s40561` **quieta** en el 7 de diciembre (artículo 44, y sigue
+siendo una revisión sistemática, de modo que van **dos semanas seguidas sin contenido nuevo de
+investigación primaria** en esa revista); `s40594` al **18 de diciembre**, y aquí está la inversión:
+la semana pasada la fecha se quedó quieta mientras el número avanzaba, y esta vez **la fecha avanzó
+y el número no se pudo obtener en tres consultas** (conocidos: 77 el 14 dic, 78 el 15, 80 el 16), de
+modo que no se publica número para `10.1186/s40594-026-00672-5`; `s44217` al **20 de diciembre**
+(artículo 1509, revisión de alcance). Tres de cinco avanzaron, dos se quedaron quietas, ninguna
+retrocedió. **La regla no cambia: mida fecha, número Y tipo, cada sesión, revista por revista, y no
+trate ninguna medición como piso ni como techo para la siguiente.** La trampa del título volvió,
+ahora en `s40561`: una consulta pegó un banner al espacio del 7 de diciembre y otra se lo dio a la
+revisión de AR y VR; el título de ese techo queda **provisional**, con dos concordantes contra una
+discordante. Y se suma un tercer caso de autoría incompatible por índice, en el techo de
+`s44217`: una consulta dio Inbaraj, Sneha y Murugesan y otra Inbaraj, Sneha y Suthadevan.
+
 **MEDIDOS EL 2026-12-14, y la regla «mida fecha Y número» pasa de recomendación a OBLIGACIÓN.**
 `s41239` al **8 de diciembre** (artículo 71, y esta vez sí es investigación, no corrección);
 `s10639` al **9** (artículo 23); `s40561` al **7** (artículo 44, y con la trampa del tipo: su
@@ -484,6 +566,18 @@ aceptado 18 de junio, publicado 14 de julio de 2026), coincidiendo exacto con la
 anterior. Probar solo la forma documentada habría declarado la ruta caída por segunda semana
 seguida, que es el error que esta misma retractación corrigió.
 
+**Medido el 2026-12-21: la ruta sigue sana por tercera semana, y aparece un CUARTO COMPORTAMIENTO
+que hay que distinguir de los otros tres.** El DOI de control `10.3389/feduc.2026.1874639` devolvió
+otra vez el 14 de julio de 2026, con título, autores (Kasperski, Hemi, Angelini, Chimicz) y cifras,
+exacto a las mediciones del 30 de noviembre y el 7 de diciembre. El tercer estado se confirmó una
+vez más: con `10.3389/feduc.2026.1956173` la ruta entregó **recepción el 2 de agosto y aceptación el
+28 de noviembre de primera mano, y ninguna fecha de publicación**. **Lo nuevo: un DOI de la ventana
+(`10.3389/fpsyg.2026.2020443`) NO EXISTE en el índice en absoluto, ni por DOI ni por título, con el
+control funcionando el mismo día.** Eso es «el objeto está por encima del techo», no «la ruta se
+cayó» ni «la forma de la consulta dejó de funcionar». Son cuatro estados y se confunden entre sí;
+este archivo ya se equivocó dos veces leyendo el segundo como el primero. La regla de probar una
+segunda forma contra un objeto de control sigue siendo la única defensa.
+
 **Medido el 2026-12-14: la ruta del DOI desnudo más `allowed_domains` sigue sana, y hay un TERCER
 ESTADO dentro de un mismo objeto.** Verificada contra el DOI de control `10.3389/feduc.2026.1874639`,
 que devolvió otra vez el 14 de julio de 2026 con volumen, título y autores. El matiz nuevo: la ruta
@@ -510,6 +604,18 @@ falsos positivos. `git log --diff-filter=A` tampoco sirve, porque un commit de m
 reescribió frontmatter en masa. El filtro correcto es `published` con fecha completa; lo
 demás queda sin fechar. La citación con DOI vive al final de cada artículo bajo `## Citation`
 y sí es fiable.
+
+**Medido el 2026-12-21: rezago CERO otra vez, y la trampa de `created` empeoró en MAGNITUD.** Último
+commit del mismo día a las 06:16 y artículo más reciente con `published` del 18 de diciembre, tres
+empatados en esa fecha. El digesto creció a **3.656 artículos** (eran 3.076 el 14 de diciembre), de
+los que **832 declaran fecha completa en `published`**. Las dos trampas se confirman y las dos van a
+peor en proporción:
+1. **Del entrecomillado: 817 de los 832 vienen entrecomillados y solo 15 desnudos.** Un grep que
+   exija el valor desnudo devuelve el **1,8 %** del total.
+2. **De `created`: 602 artículos con `created` en la ventana contra 58 con `published` en ella, o
+   sea 544 falsos positivos**, contra 137 la semana pasada. El commit de ese día se titula
+   explícitamente «backlog» y buena parte de esos 602 son ingestas de material viejo, lo cual
+   **refuerza** el filtro por `published` en lugar de debilitarlo.
 
 **Medido el 2026-12-14: rezago de tres días, y DOS TRAMPAS NUEVAS DE LECTURA.** Último commit del
 mismo día a las 05:18 y artículo más reciente con `published` del 11 de diciembre. El denominador
@@ -568,6 +674,30 @@ lunes 30 trae aproximadamente el doble de un lunes normal, compatible con absorc
 viernes sin forma de confirmarlo. Bandas contiguas, ningún identificador huérfano, nada que
 fechar por intervalo.
 
+Bandas del 14 al 21 de diciembre de 2026, solo `announce_type=new`, sobre siete categorías: lun 14
+`2612.17348`-`2612.19029` (357, **coincide exacto** con la medición de la semana anterior, lo cual
+valida que dos tuberías de parseo independientes dan el mismo número); mar 15
+`2612.19047`-`2612.22960` (714); mié 16 `2612.22966`-`2612.25135` (355); jue 17
+`2612.25151`-`2612.27227` (324); vie 18 `2612.27236`-`2612.29450` (441). Total del 15 al 18: 1.834
+entradas únicas. **Semana limpia dentro de los días hábiles: ninguno de los cuatro modos de falla
+apareció.** Bandas contiguas, ningún huérfano, y las comprobaciones de deduplicación por
+identificador contra el día anterior dieron solape **cero** en los 35 pares posibles, categoría por
+categoría y sobre el conjunto, o sea ningún feed rancio. Sábado 19 y domingo 20 traen el archivo
+vacío de 892 bytes en las siete categorías, que es lo esperado por los `skipDays`.
+
+**QUINTO CASO, y es de calendario y no de falla: el anuncio del lunes 21 NO ESTABA RECOLECTADO a
+media mañana.** Los siete archivos del 21 existen, pesan 892 bytes, declaran su `pubDate` del lunes
+y son **estructuralmente idénticos a los del sábado** (un `diff` neutralizando `pubDate` y
+`lastBuildDate` entre `cs.CY/2026-12-19` y `cs.CY/2026-12-21` sale vacío). Md5 del 21:
+`fc6005db183b8ad41ee93eb1c8a3b9c9` (cs.CY), `7ff33e9ab654b9f8c396f653b0813392` (cs.HC),
+`13975859fe15240866203fff9009544e` (cs.CL), `07c312639d06cce4f02a9a76d68d6013` (cs.AI),
+`17cce590f5316468e47251e933bf4aca` (cs.DL), `8b732b35488fb14d1b8ddba3867b5289` (cs.SE),
+`97bd443f907de1219560315a04c6103b` (cs.LG). Lectura: el recolector corrió a las 00:24 hora del Este
+antes de que arXiv publicara. **No es el modo de falla del archivo vacío, es el día en curso sin
+recolectar**, y por tanto se llena más tarde. Para una rutina que corre el lunes por la mañana, la
+consecuencia práctica es que **la ventana se cierra de hecho el viernes anterior**; si hace falta el
+lunes, vuelva a clonar más tarde o cúbralo con `edtechdev/aied`.
+
 Bandas del 8 al 14 de diciembre de 2026, solo `announce_type=new`, sobre siete categorías: mar 8
 `2612.07986`-`2612.11711` (743); mié 9 `2612.11727`-`2612.13684` (397); jue 10
 `2612.13735`-`2612.15491` (320); vie 11 `2612.15506`-`2612.17333` (311); sáb 12 **sin anuncio
@@ -619,9 +749,69 @@ calificador. Vuelva a medirlo antes de dar por buena cualquiera de las dos versi
 
 **Técnica nueva y de alto rendimiento, medida el 2026-12-14: para enumerar las actas de un
 congreso, busque su PREFIJO DE DOI en el código de GitHub.** `"10.1145/3857222"` enumeró artículos
-de SIGCSE TS 2027, `"10.1109/fie68827"` los de FIE 2026 y `"10.1145/3765964"` los de Koli Calling
-2026, de primera mano, con autores y título exacto, sin tocar la página del editor. Es hoy la mejor
-vía a las actas de congresos de ingeniería y computación.
+de SIGCSE TS 2027, `"10.1109/fie68827"` los de FIE 2026 y `"10.1145/3765964"` los de **ICER 2026
+Vol. 1** (ver la corrección de abajo), de primera mano, con autores y título exacto, sin tocar la
+página del editor. Es hoy la mejor vía a las actas de congresos de ingeniería y computación.
+
+**CORRECCIÓN DEL 2026-12-21, y es del tipo contra el que este mismo archivo advierte: la técnica
+enumera bien y NOMBRA MAL.** `10.1145/3765964` **no es Koli Calling 2026**, como esta sección
+afirmó durante una semana, sino ***Proceedings of the 2026 ACM Conference on International
+Computing Education Research Vol. 1*, ICER 2026, Uppsala, 11 al 14 de agosto de 2026**, verificado
+con treinta y cuatro apariciones independientes y un registro con `event.acronym: "ICER 2026"` y
+`location: "Uppsala Sweden"`; su hermano `10.1145/3765965` es ICER 2026 Vol. 2. **Koli Calling 2026
+es `10.1145/3856208`** (verificado contra un anuncio institucional explícito y entradas bib con
+`series = {Koli Calling '26}`), e **ITiCSE 2026 es `10.1145/3803400`** (*31st ACM Conference on
+Innovation and Technology in Computer Science Education V. 1*, Madrid, 10 al 15 de julio de 2026,
+147 apariciones). El error entró porque **una sola fuente** rotuló mal el prefijo, y era justamente
+la del artículo con que se estrenó la técnica. La lección general: el prefijo acredita que los
+artículos existen y quiénes los firman, pero **el nombre del congreso lo pone quien citó, y eso se
+equivoca**. Exija un registro con acrónimo y sede del evento antes de atribuir un venue.
+
+Enumerados de primera mano el 2026-12-21, para no repetir el trabajo. **ICER 2026 Vol. 1** (24
+artículos): `3811639 3811640 3811642 3811643 3811645 3811647 3811649 3811650 3811651 3811652
+3811653 3811654 3811656 3811657 3811658 3811660 3811661 3811662 3811663 3811664 3811665 3811667
+3811669 3811670`. **Koli Calling 2026** (24): `3856209 3856211 3856213 3856217 3856224 3856225
+3856226 3856230 3856231 3856233 3856234 3856238 3856239 3856241 3856245 3856247 3856254 3856264
+3856281 3856284 3856285 3856286 3856287 3856289`. **FIE 2026** (20, y es el techo de la vía):
+`11806960 11806962 11806964 11806966 11806988 11807025 11807073 11807100 11807119 11807138 11807150
+11807206 11807253 11807315 11807320 11807351 11807426 11807499 11807548 11807607`. Dentro del mismo
+congreso puede haber DOI anunciados que todavía **no resuelven**: para `10.1145/3856208.3856226`,
+Crossref y `doi.org` devolvían 404 mientras arXiv ya lo listaba.
+
+**La búsqueda de código de FIE tiene techo y no se mueve: 18 archivos.** Cuatro formas de la
+consulta (`"10.1109/FIE68827.2026"`, `"FIE68827"`, `"10.1109/FIE68827"`, `"FIE68827.2026.118"`)
+dieron 18, 18, 18 y 17. No es fragilidad de la formulación, es el alcance del índice; veinte
+artículos es todo lo que esa vía rinde. **Y el barrido de FIE 2026 se cierra sin cosecha nueva:**
+sus dos únicos trabajos con datos reales y cifras (`...11807315` y `...11807073`, los dos de
+Vykopal y Švábenský) ya estaban cubiertos desde octubre y noviembre como preprints; su novedad es
+que el DOI quedó citable. Para cinco DOI hay título exacto y **no autores**, porque los títulos
+salieron de `FelpsManzoni/llm-rsl-filter` (`data/ieee/papers.csv`, unido por `paper_id` a
+`data/ieee/metadata.csv`), un conjunto que no tiene campo de autores.
+
+**Dos hosts más, medidos el 2026-12-21.** `zenodo.org` responde **403 al CONNECT**, y duele porque
+ahí vive el depósito de datos de Švábenský (registro `21396276`), el único paquete de replicación
+serio de todo el barrido de congresos; con `gitlab.fi.muni.cz` ya cerrado, ese grupo queda fuera por
+las dos vías. `raw.githubusercontent.com` funcionó en los más de cien archivos descargados, sin un
+solo fallo, igual que `git clone` sobre GitHub y `gh api search/repositories -f q='repo:owner/nombre'`.
+
+**El campo `published` del API Atom de arXiv puede contradecir al identificador, y por MESES.** Para
+`2612.25184v1` declara `2026-10-14`, imposible para un identificador `2612`; la banda del archivo de
+RSS lo pone en el anuncio del jueves 17 de diciembre, y ese es el dato defendible. Es un modo de
+falla distinto del ya anotado (el digesto fecha los preprints un día por debajo): aquí el desfase es
+de dos meses y viene del propio arXiv. **Fechar un preprint se hace con el archivo de RSS y con
+nada más.**
+
+**`gh api search/code` con `per_page=100&page=2` devuelve `items=[]` sin error** cuando el total cabe
+en una página. Mire `items|length`, no `total_count`.
+
+**Y los calificadores de fecha de `search/repositories` siguen funcionando, pero el nicho está
+vacío.** `"replication package" education AI pushed:>=2026-12-14` devolvió **1** (y vetado entero
+resultó ser el paquete de una revisión de literatura, sin datos de estudiantes, aunque honesto y sin
+el patrón de octubre); `"computing education" replication pushed:>=2026-12-14` devolvió **0**;
+`"replication package" in:name pushed:>=2026-12-14` devolvió 30, todos de ingeniería de software.
+**Lección de formulación: `in:description` con sustantivos genéricos («students», «engineering
+students») devuelve 79 y 148 portafolios personales y cero investigación.** La frase tiene que ser
+jerga investigadora para que el resultado valga.
 
 **Y FIE 2026 dejó de ser ciega: sus actas entraron a IEEE Xplore el 7 de diciembre de 2026**,
 verificado por dos vías concordantes (la cadena indexada con fecha de alta, y el commit del 11 de
